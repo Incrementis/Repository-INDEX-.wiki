@@ -2,6 +2,12 @@
 
 ![ERROR: No image found!](https://github.com/Incrementis/Repository-INDEX-/blob/master/Effective%20Javascript/Book_Cover.jpg)
 
+The idea of the following collection of repositories is to convert the knowledge into own created mini projects, made with the help of the book "_**Effective JavaScript 68 Specific Ways to Harness the Power of JavaScript by David Herman**_".
+Also it should help to confirm the content of the book and can be used as a prop. Another benefit is that through the reading the mini projects get a much stronger validation. 
+
+Please feel free to use them^^! 
+
+
 ### Item 1
 * [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)
 * [1.2.Javascript-strict-mode-](https://github.com/Incrementis/Javascript-strict-mode-)
