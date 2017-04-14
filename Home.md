@@ -7,4 +7,3 @@ There is a good chance that the index will evolve over time to reach a better us
 Please, feel free to use it as you see fit and enjoy your stay^^!
 
 
-STILL IN WORK!
