@@ -3,14 +3,14 @@
 The idea of the following collection of repositories is to convert the knowledge into own created mini projects, made with the help of the book "_**Effective JavaScript 68 Specific Ways to Harness the Power of JavaScript by David Herman**_".
 Also it should help to confirm the content of the book and can be used as a prop. Another benefit is that through the reading the mini projects get a much stronger validation. 
 
-Please feel free to use them^^! 
+Please, feel free to use them^^! 
 
 
 ### Item 1
 * [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)
 * [1.2.Javascript-strict-mode-](https://github.com/Incrementis/Javascript-strict-mode-)
 * [1.3.Javascript-concatenating-strict-files-](https://github.com/Incrementis/Javascript-concatenating-strict-files-)
-* [1.4.Javascript-wrapping-strict-mode-](https://github.com/Incrementis/Javascript-concatenating-strict-files-)
+* [1.4.Javascript-wrapping-strict-mode-](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)
 
 ### Item 2
 * [2.1.Javascript-floating-point-overview-](https://github.com/Incrementis/Javascript-floating-point-overview-)
