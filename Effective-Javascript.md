@@ -18,6 +18,6 @@ Please, feel free to use them^^!
 ### Item 3
 * [3.1.Javascript-overloaded-plus-operator-](https://github.com/Incrementis/Javascript-overloaded-plus-operator-)
 * [3.2.Javascript-bitwise-operations-with-string-inputs-](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-)
-* [3.3.Javascript-NaN-](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)
+* [3.3.Javascript-NaN-](https://github.com/Incrementis/Javascript-NaN-/wiki)
 
 STILL IN WORK!!
