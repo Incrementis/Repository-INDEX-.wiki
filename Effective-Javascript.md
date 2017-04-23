@@ -5,6 +5,7 @@ Also it should help to confirm the content of the book and can be used as a prop
 
 Please, feel free to use them^^! 
 
+STILL IN WORK!!
 
 ### Item 1
 * [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)
@@ -20,4 +21,3 @@ Please, feel free to use them^^!
 * [3.2.Javascript-bitwise-operations-with-string-inputs-](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-)
 * [3.3.Javascript-NaN-](https://github.com/Incrementis/Javascript-NaN-)
 * [3.4.Javascript-valueOf-and-toString-](https://github.com/Incrementis/Javascript-valueOf-and-toString-)
-STILL IN WORK!!
