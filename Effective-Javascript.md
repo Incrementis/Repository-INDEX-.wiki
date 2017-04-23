@@ -19,5 +19,5 @@ Please, feel free to use them^^!
 * [3.1.Javascript-overloaded-plus-operator-](https://github.com/Incrementis/Javascript-overloaded-plus-operator-)
 * [3.2.Javascript-bitwise-operations-with-string-inputs-](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-)
 * [3.3.Javascript-NaN-](https://github.com/Incrementis/Javascript-NaN-)
-
+* [https://github.com/Incrementis/Javascript-valueOf-and-toString-](https://github.com/Incrementis/Javascript-valueOf-and-toString-)
 STILL IN WORK!!
