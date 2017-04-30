@@ -22,3 +22,6 @@ STILL IN WORK!!
 * [3.3.Javascript-NaN-](https://github.com/Incrementis/Javascript-NaN-)
 * [3.4.Javascript-valueOf-and-toString-](https://github.com/Incrementis/Javascript-valueOf-and-toString-)
 * [3.5.Javascript-truthiness-undefined-](https://github.com/Incrementis/Javascript-truthiness-undefined-)
+
+### Item 4
+* [4.1.Javascript-object-and-primitive-strings-](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/tree/master)
