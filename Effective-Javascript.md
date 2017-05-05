@@ -25,3 +25,6 @@ STILL IN WORK!!
 
 ### Item 4
 * [4.1.Javascript-object-and-primitive-strings-](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/tree/master)
+
+### Item 5
+* [5.1.Javascript-comparison-equal-operators-](https://github.com/Incrementis/Javascript-comparison-equal-operators-)
