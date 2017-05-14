@@ -29,3 +29,6 @@ STILL IN WORK!!
 ### Item 5
 * [5.1.Javascript-comparison-equal-operators-](https://github.com/Incrementis/Javascript-comparison-equal-operators-)
 * [5.2.Javascript-rules-for-equal-to-operator-](https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-)
+
+### Item 6
+* [6.1.Javascript-semicolon-first-rule-](https://github.com/Incrementis/Javascript-semicolon-first-rule-)
