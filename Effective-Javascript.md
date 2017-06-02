@@ -34,3 +34,6 @@ STILL IN WORK!!
 * [6.1.Javascript-semicolon-first-rule-](https://github.com/Incrementis/Javascript-semicolon-first-rule-)
 * [6.2.Javascript-semicolon-second-rule-](https://github.com/Incrementis/Javascript-semicolon-second-rule-)
 * [6.3.Javascript-semicolon-third-rule-](https://github.com/Incrementis/Javascript-semicolon-third-rule-)
+
+### Item 7
+* [7.1.Javascript-unicode-](https://github.com/Incrementis/Javascript-unicode-)
