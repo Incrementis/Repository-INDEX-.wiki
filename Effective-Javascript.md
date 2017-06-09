@@ -7,6 +7,7 @@ Please, feel free to use them^^!
 
 STILL IN WORK!!
 
+## Chapter 1
 ### Item 1
 * [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)
 * [1.2.Javascript-strict-mode-](https://github.com/Incrementis/Javascript-strict-mode-)
@@ -37,3 +38,7 @@ STILL IN WORK!!
 
 ### Item 7
 * [7.1.Javascript-unicode-](https://github.com/Incrementis/Javascript-unicode-)
+
+## Chapter 2
+### Item 8 & Item 9
+* [(8 & 9).1.Javascript-global-variables-ex-var-](https://github.com/Incrementis/Javascript-global-variables-ex-var-)
