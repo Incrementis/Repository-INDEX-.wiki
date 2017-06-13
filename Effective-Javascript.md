@@ -42,3 +42,6 @@ STILL IN WORK!!
 ## Chapter 2
 ### Item 8 & Item 9
 * [(8 & 9).1.Javascript-global-variables-ex-var-](https://github.com/Incrementis/Javascript-global-variables-ex-var-)
+
+### Item 10
+* [10.1.Javascript-keyword-with-](https://github.com/Incrementis/Javascript-keyword-with-)
