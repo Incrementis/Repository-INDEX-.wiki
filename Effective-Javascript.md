@@ -45,3 +45,6 @@ STILL IN WORK!!
 
 ### Item 10
 * [10.1.Javascript-keyword-with-](https://github.com/Incrementis/Javascript-keyword-with-)
+
+### Item 11
+* [11.1.Javascript-closures-fact-one-](https://github.com/Incrementis/Javascript-closures-fact-one-)
