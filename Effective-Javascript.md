@@ -49,3 +49,4 @@ STILL IN WORK!!
 ### Item 11
 * [11.1.Javascript-closures-fact-one-](https://github.com/Incrementis/Javascript-closures-fact-one-)
 * [11.2.Javascript-closures-fact-two-](https://github.com/Incrementis/Javascript-closures-fact-two-)
+* [11.3.Javascript-closures-fact-three-](https://github.com/Incrementis/Javascript-closures-fact-three-)
