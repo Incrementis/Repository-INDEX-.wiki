@@ -53,3 +53,4 @@ STILL IN WORK!!
 
 ### Item 12
 * [12.1.Javascript-variable-hoisting-](https://github.com/Incrementis/Javascript-variable-hoisting-)
+* [12.2.Javascript-hoisting-and-try-catch-](https://github.com/Incrementis/Javascript-hoisting-and-try-catch-)
