@@ -54,3 +54,6 @@ STILL IN WORK!!
 ### Item 12
 * [12.1.Javascript-variable-hoisting-](https://github.com/Incrementis/Javascript-variable-hoisting-)
 * [12.2.Javascript-hoisting-and-try-catch-](https://github.com/Incrementis/Javascript-hoisting-and-try-catch-)
+
+### Item 13
+* [13.1.Javascript-IFFE-and-local-scopes-](https://github.com/Incrementis/Javascript-IFFE-and-local-scopes-)
