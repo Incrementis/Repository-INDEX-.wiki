@@ -62,4 +62,4 @@ STILL IN WORK!!
 * [14.1.Javascript-recursive-function-](https://github.com/Incrementis/Javascript-recursive-function-)
 
 ### Item 15
-* [15.1.block-local-function-declarations-](https://github.com/Incrementis/block-local-function-declarations-)
+* [15.1.Javascript-block-local-function-declarations-](https://github.com/Incrementis/Javascript-block-local-function-declarations-)
