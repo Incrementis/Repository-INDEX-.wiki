@@ -66,3 +66,7 @@ STILL IN WORK!!
 
 ### Item 16 & Item 17
 * [(16 & 17).1.Javascript-function-eval-](https://github.com/Incrementis/Javascript-function-eval-)
+
+## Chapter 3
+### Item 18
+* [18.1.Javascript-function-method-constructor-call-](https://github.com/Incrementis/Javascript-function-method-constructor-call-)
