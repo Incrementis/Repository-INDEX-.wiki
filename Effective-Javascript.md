@@ -5,7 +5,15 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
+ _**The following tools were used:**_
+ * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
+ * [Notepad++](https://notepad-plus-plus.org/) for coding
+
+
+
 STILL IN WORK!!
+
+<br>
 
 ## Chapter 1
 ### Item 1
