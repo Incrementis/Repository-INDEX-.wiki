@@ -79,3 +79,6 @@ STILL IN WORK!!
 ### Item 18
 * [18.1.Javascript-function-method-constructor-call-](https://github.com/Incrementis/Javascript-function-method-constructor-call-)
 * [18.2.Javascript-a-little-bit-about-this-](https://github.com/Incrementis/Javascript-a-little-bit-about-this-)
+
+### Item 19
+* [19.1.Javascript-higher-order-functions-](https://github.com/Incrementis/Javascript-higher-order-functions-)
