@@ -83,3 +83,6 @@ STILL IN WORK!!
 ### Item 19
 * [19.1.Javascript-higher-order-functions-](https://github.com/Incrementis/Javascript-higher-order-functions-)
 * [19.2.Javascript-an-own-high-order-function-](https://github.com/Incrementis/Javascript-an-own-high-order-function-)
+
+### Item 20
+* [20.1.Javascript-dictonary-object-and-hasOwnProperty-](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-)
