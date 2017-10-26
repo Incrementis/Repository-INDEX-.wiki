@@ -86,3 +86,4 @@ STILL IN WORK!!
 
 ### Item 20
 * [20.1.Javascript-dictonary-object-and-hasOwnProperty-](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-)
+* [20.2.Javascript-call-methods-with-call-](https://github.com/Incrementis/Javascript-call-methods-with-call-)
