@@ -10,6 +10,11 @@ Please, feel free to use them^^!
  * [Notepad++](https://notepad-plus-plus.org/) for coding
  * [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing
 
+_**Basic requirements:**_
+* Basic knowledge in [HTML](https://www.w3schools.com/html/)
+* Basic knowledge in [HTML style](https://www.w3schools.com/html/html_styles.asp)
+* Basic knowledge in programming (What is a "function, loop, if-statement, data type, variable)
+
 
 STILL IN WORK!!
 
