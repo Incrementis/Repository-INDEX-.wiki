@@ -95,3 +95,6 @@ STILL IN WORK!!
 
 ### Item 21
 * [21.1.Javascript-use-of-apply-](https://github.com/Incrementis/Javascript-use-of-apply-)
+
+### Item 22
+* [22.1.Javascript-variadic-functions-and-arguments-](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-)
