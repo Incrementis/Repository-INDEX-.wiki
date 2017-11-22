@@ -98,3 +98,6 @@ STILL IN WORK!!
 
 ### Item 22
 * [22.1.Javascript-variadic-functions-and-arguments-](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-)
+
+### Item 23
+* [23.1.Javascript-shifting-](https://github.com/Incrementis/Javascript-shifting-)
