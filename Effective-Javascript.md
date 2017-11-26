@@ -71,8 +71,10 @@ Showing the second of three facts about closures <br><hr> <img src="https://gith
 Showing the last of three facts about closures <br><hr> <img src="https://github.com/Incrementis/Javascript-closures-fact-three-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 12
-* [12.1.Javascript-variable-hoisting-](https://github.com/Incrementis/Javascript-variable-hoisting-)
-* [12.2.Javascript-hoisting-and-try-catch-](https://github.com/Incrementis/Javascript-hoisting-and-try-catch-)
+* [12.1.Javascript-variable-hoisting-](https://github.com/Incrementis/Javascript-variable-hoisting-)<details><summary>Description</summary>
+Showing variable hoisting by implementing a very simplified game <br><hr> <img src="https://github.com/Incrementis/Javascript-variable-hoisting-/blob/master/wiki_images/Figure1.JPG"> <hr> </details>
+* [12.2.Javascript-hoisting-and-try-catch-](https://github.com/Incrementis/Javascript-hoisting-and-try-catch-)<details><summary>Description</summary>
+Showing how variable hoisting behaves with try...catch <br><hr> <img src="https://github.com/Incrementis/Javascript-hoisting-and-try-catch-/blob/master/wiki_images/Figure1.JPG"> <hr> </details>
 
 ### Item 13
 * [13.1.Javascript-IFFE-and-local-scopes-](https://github.com/Incrementis/Javascript-IFFE-and-local-scopes-)
