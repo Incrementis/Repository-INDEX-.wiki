@@ -22,10 +22,10 @@ STILL IN WORK!!
 
 ## Chapter 1
 ### Item 1
-* [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)
-* [1.2.Javascript-strict-mode-](https://github.com/Incrementis/Javascript-strict-mode-)
-* [1.3.Javascript-concatenating-strict-files-](https://github.com/Incrementis/Javascript-concatenating-strict-files-)
-* [1.4.Javascript-wrapping-strict-mode-](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)
+* [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)<details><summary>Description</summary>Checking if the keyword "const" can be used as a synonym for keyword "var" </details>
+* [1.2.Javascript-strict-mode-](https://github.com/Incrementis/Javascript-strict-mode-)<details><summary>Description</summary>Testing strict mode in Javascript <br> <img src="https://github.com/Incrementis/Javascript-strict-mode-/blob/master/Error.JPG"> </details>
+* [1.3.Javascript-concatenating-strict-files-](https://github.com/Incrementis/Javascript-concatenating-strict-files-)<details><summary>Description</summary> Checking how strict mode works when concatenating two js files </details>
+* [1.4.Javascript-wrapping-strict-mode-](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)<details><summary>Description</summary>Wrapping the body of two js files to achieve safe strict mode use</details>
 
 ### Item 2
 * [2.1.Javascript-floating-point-overview-](https://github.com/Incrementis/Javascript-floating-point-overview-)
