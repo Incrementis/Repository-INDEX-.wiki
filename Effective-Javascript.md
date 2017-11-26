@@ -46,9 +46,9 @@ STILL IN WORK!!
 * [5.2.Javascript-rules-for-equal-to-operator-](https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-)<details><summary>Description</summary>Testing the "==" operator with different types and explaining why <br><hr> <img src="https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 6
-* [6.1.Javascript-semicolon-first-rule-](https://github.com/Incrementis/Javascript-semicolon-first-rule-)
-* [6.2.Javascript-semicolon-second-rule-](https://github.com/Incrementis/Javascript-semicolon-second-rule-)
-* [6.3.Javascript-semicolon-third-rule-](https://github.com/Incrementis/Javascript-semicolon-third-rule-)
+* [6.1.Javascript-semicolon-first-rule-](https://github.com/Incrementis/Javascript-semicolon-first-rule-)<details><summary>Description</summary>Checking one of three rules of how to insert semicolons <br><hr> <img src="https://github.com/Incrementis/Javascript-semicolon-first-rule-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [6.2.Javascript-semicolon-second-rule-](https://github.com/Incrementis/Javascript-semicolon-second-rule-)<details><summary>Description</summary>Checking one of three rules of how to insert semicolons <br><hr> <img src="https://github.com/Incrementis/Javascript-semicolon-second-rule-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [6.3.Javascript-semicolon-third-rule-](https://github.com/Incrementis/Javascript-semicolon-third-rule-)<details><summary>Description</summary>Checking one of three rules of how to insert semicolons <br><hr> <img src="https://github.com/Incrementis/Javascript-semicolon-third-rule-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 7
 * [7.1.Javascript-unicode-](https://github.com/Incrementis/Javascript-unicode-)
