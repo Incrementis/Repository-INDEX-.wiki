@@ -63,9 +63,12 @@ Shows that global variables can be initialized without keyword var <br><hr> <img
 Showing the use of keyword "with" with the help of a simple sentence generator <br><hr> <img src="https://github.com/Incrementis/Javascript-keyword-with-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 11
-* [11.1.Javascript-closures-fact-one-](https://github.com/Incrementis/Javascript-closures-fact-one-)
-* [11.2.Javascript-closures-fact-two-](https://github.com/Incrementis/Javascript-closures-fact-two-)
-* [11.3.Javascript-closures-fact-three-](https://github.com/Incrementis/Javascript-closures-fact-three-)
+* [11.1.Javascript-closures-fact-one-](https://github.com/Incrementis/Javascript-closures-fact-one-)<details><summary>Description</summary>
+Showing the first of three facts about closures with the help of a simple calculation  <br><hr> <img src="https://github.com/Incrementis/Javascript-closures-fact-one-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [11.2.Javascript-closures-fact-two-](https://github.com/Incrementis/Javascript-closures-fact-two-)<details><summary>Description</summary>
+Showing the second of three facts about closures <br><hr> <img src="https://github.com/Incrementis/Javascript-closures-fact-two-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [11.3.Javascript-closures-fact-three-](https://github.com/Incrementis/Javascript-closures-fact-three-)<details><summary>Description</summary>
+Showing the last of three facts about closures <br><hr> <img src="https://github.com/Incrementis/Javascript-closures-fact-three-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 12
 * [12.1.Javascript-variable-hoisting-](https://github.com/Incrementis/Javascript-variable-hoisting-)
