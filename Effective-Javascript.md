@@ -95,12 +95,14 @@ Explaining eval with the help of a nested function and indirect/direct call <br>
 
 ## Chapter 3
 ### Item 18
-* [18.1.Javascript-function-method-constructor-call-](https://github.com/Incrementis/Javascript-function-method-constructor-call-)
-* [18.2.Javascript-a-little-bit-about-this-](https://github.com/Incrementis/Javascript-a-little-bit-about-this-)
+* [18.1.Javascript-function-method-constructor-call-](https://github.com/Incrementis/Javascript-function-method-constructor-call-)<details><summary>Description</summary>
+Showing the difference between function-, method- and constructor call by telling three black humor jokes <br><hr> <img src="https://github.com/Incrementis/Javascript-function-method-constructor-call-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [18.2.Javascript-a-little-bit-about-this-](https://github.com/Incrementis/Javascript-a-little-bit-about-this-)<details><summary>Description</summary>
+Showing a small extract about the keyword "this" <br><hr> <img src="https://github.com/Incrementis/Javascript-a-little-bit-about-this-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 19
-* [19.1.Javascript-higher-order-functions-](https://github.com/Incrementis/Javascript-higher-order-functions-)
-* [19.2.Javascript-an-own-high-order-function-](https://github.com/Incrementis/Javascript-an-own-high-order-function-)
+* [19.1.Javascript-higher-order-functions-](https://github.com/Incrementis/Javascript-higher-order-functions-)<details><summary>Description</summary>Showing an use of higher order functions with "forEach", "map", "filter", "reduce", "reduceRight" and "sort". <br><hr> <img src="https://github.com/Incrementis/Javascript-higher-order-functions-/blob/master/wiki_images/Figure1.JPG"> <hr> </details>
+* [19.2.Javascript-an-own-high-order-function-](https://github.com/Incrementis/Javascript-an-own-high-order-function-)<details><summary>Description</summary>Showing when to implement an own High-order function <br><hr> <img src="https://github.com/Incrementis/Javascript-an-own-high-order-function-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 20
 * [20.1.Javascript-dictonary-object-and-hasOwnProperty-](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-)
