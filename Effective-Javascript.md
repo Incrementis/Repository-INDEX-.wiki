@@ -109,10 +109,10 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 * [20.2.Javascript-call-methods-with-call-](https://github.com/Incrementis/Javascript-call-methods-with-call-)<details><summary>Description</summary>Using the js method "call" in combination with a high-order-fnction among others to put objects from a shelf to a cart <br><hr> <img src="https://github.com/Incrementis/Javascript-call-methods-with-call-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 21
-* [21.1.Javascript-use-of-apply-](https://github.com/Incrementis/Javascript-use-of-apply-)
+* [21.1.Javascript-use-of-apply-](https://github.com/Incrementis/Javascript-use-of-apply-)<details><summary>Description</summary>Testing the use of js method "apply" with the help of an own made and strongly simplified face customizer <br><hr> <img src="https://github.com/Incrementis/Javascript-use-of-apply-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 22
-* [22.1.Javascript-variadic-functions-and-arguments-](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-)
+* [22.1.Javascript-variadic-functions-and-arguments-](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-)<details><summary>Description</summary>Implementing the variadic function as a small wrapper by using the js object "arguments". <br><hr> <img src="https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 ### Item 23
-* [23.1.Javascript-shifting-](https://github.com/Incrementis/Javascript-shifting-)
+* [23.1.Javascript-shifting-](https://github.com/Incrementis/Javascript-shifting-)<details><summary>Description</summary>Using the javascript method "shift" in a marginal and unimproved tic tac toe game <br><hr> <img src="https://github.com/Incrementis/Javascript-shifting-/blob/master/wiki_images/Figure1.png"> <hr> </details>
