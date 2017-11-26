@@ -105,8 +105,8 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 * [19.2.Javascript-an-own-high-order-function-](https://github.com/Incrementis/Javascript-an-own-high-order-function-)<details><summary>Description</summary>Showing when to implement an own High-order function <br><hr> <img src="https://github.com/Incrementis/Javascript-an-own-high-order-function-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 20
-* [20.1.Javascript-dictonary-object-and-hasOwnProperty-](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-)
-* [20.2.Javascript-call-methods-with-call-](https://github.com/Incrementis/Javascript-call-methods-with-call-)
+* [20.1.Javascript-dictonary-object-and-hasOwnProperty-](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-)<details><summary>Description</summary>Showing a dictonary object and how to destroy and repair its "hasOwnProperty" method <br><hr> <img src="https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [20.2.Javascript-call-methods-with-call-](https://github.com/Incrementis/Javascript-call-methods-with-call-)<details><summary>Description</summary>Using the js method "call" in combination with a high-order-fnction among others to put objects from a shelf to a cart <br><hr> <img src="https://github.com/Incrementis/Javascript-call-methods-with-call-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 21
 * [21.1.Javascript-use-of-apply-](https://github.com/Incrementis/Javascript-use-of-apply-)
