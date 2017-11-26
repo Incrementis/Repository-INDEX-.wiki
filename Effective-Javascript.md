@@ -77,16 +77,21 @@ Showing variable hoisting by implementing a very simplified game <br><hr> <img s
 Showing how variable hoisting behaves with try...catch <br><hr> <img src="https://github.com/Incrementis/Javascript-hoisting-and-try-catch-/blob/master/wiki_images/Figure1.JPG"> <hr> </details>
 
 ### Item 13
-* [13.1.Javascript-IFFE-and-local-scopes-](https://github.com/Incrementis/Javascript-IFFE-and-local-scopes-)
+* [13.1.Javascript-IFFE-and-local-scopes-](https://github.com/Incrementis/Javascript-IFFE-and-local-scopes-)<details><summary>Description</summary>
+Use and transport of a minimum understanding of IFFE and local scopes <br><hr> <img src="https://github.com/Incrementis/Javascript-IFFE-and-local-scopes-/blob/master/wiki_images/Figure1.JPG"> <hr> </details>
 
 ### Item 14
-* [14.1.Javascript-recursive-function-](https://github.com/Incrementis/Javascript-recursive-function-)
+* [14.1.Javascript-recursive-function-](https://github.com/Incrementis/Javascript-recursive-function-)<details><summary>Description</summary>
+Testing a recursive function by implementing a small binary tree and showing an interesting problem <br><hr> <img src="https://github.com/Incrementis/Javascript-recursive-function-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 15
-* [15.1.Javascript-block-local-function-declarations-](https://github.com/Incrementis/Javascript-block-local-function-declarations-)
+* [15.1.Javascript-block-local-function-declarations-](https://github.com/Incrementis/Javascript-block-local-function-declarations-)<details><summary>Description</summary>
+Showing an example of function declaration in combination with local block scoping <br><hr> <img src="https://github.com/Incrementis/Javascript-block-local-function-declarations-/blob/master/wiki_images/Figure2.JPG"> <hr> </details>
+
 
 ### Item 16 & Item 17
-* [(16 & 17).1.Javascript-function-eval-](https://github.com/Incrementis/Javascript-function-eval-)
+* [(16 & 17).1.Javascript-function-eval-](https://github.com/Incrementis/Javascript-function-eval-)<details><summary>Description</summary>
+Explaining eval with the help of a nested function and indirect/direct call <br><hr> <img src="https://github.com/Incrementis/Javascript-function-eval-/blob/master/wiki_images/Figure1.JPG"> <hr> </details>
 
 ## Chapter 3
 ### Item 18
