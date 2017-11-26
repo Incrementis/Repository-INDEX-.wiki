@@ -42,8 +42,8 @@ STILL IN WORK!!
 
 
 ### Item 5
-* [5.1.Javascript-comparison-equal-operators-](https://github.com/Incrementis/Javascript-comparison-equal-operators-)
-* [5.2.Javascript-rules-for-equal-to-operator-](https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-)
+* [5.1.Javascript-comparison-equal-operators-](https://github.com/Incrementis/Javascript-comparison-equal-operators-)<details><summary>Description</summary>Checking the difference between "==" and "==="  <br><hr> <img src="https://github.com/Incrementis/Javascript-comparison-equal-operators-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [5.2.Javascript-rules-for-equal-to-operator-](https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-)<details><summary>Description</summary>Testing the "==" operator with different types and explaining why <br><hr> <img src="https://github.com/Incrementis/Javascript-rules-for-equal-to-operator-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 6
 * [6.1.Javascript-semicolon-first-rule-](https://github.com/Incrementis/Javascript-semicolon-first-rule-)
