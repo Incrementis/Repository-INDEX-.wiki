@@ -55,10 +55,12 @@ STILL IN WORK!!
 
 ## Chapter 2
 ### Item 8 & Item 9
-* [(8 & 9).1.Javascript-global-variables-ex-var-](https://github.com/Incrementis/Javascript-global-variables-ex-var-)
+* [(8 & 9).1.Javascript-global-variables-ex-var-](https://github.com/Incrementis/Javascript-global-variables-ex-var-)<details><summary>Description</summary>
+Shows that global variables can be initialized without keyword var <br><hr> <img src="https://github.com/Incrementis/Javascript-global-variables-ex-var-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 10
-* [10.1.Javascript-keyword-with-](https://github.com/Incrementis/Javascript-keyword-with-)
+* [10.1.Javascript-keyword-with-](https://github.com/Incrementis/Javascript-keyword-with-)<details><summary>Description</summary>
+Showing the use of keyword "with" with the help of a simple sentence generator <br><hr> <img src="https://github.com/Incrementis/Javascript-keyword-with-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 11
 * [11.1.Javascript-closures-fact-one-](https://github.com/Incrementis/Javascript-closures-fact-one-)
