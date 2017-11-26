@@ -51,7 +51,7 @@ STILL IN WORK!!
 * [6.3.Javascript-semicolon-third-rule-](https://github.com/Incrementis/Javascript-semicolon-third-rule-)<details><summary>Description</summary>Checking one of three rules of how to insert semicolons <br><hr> <img src="https://github.com/Incrementis/Javascript-semicolon-third-rule-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 7
-* [7.1.Javascript-unicode-](https://github.com/Incrementis/Javascript-unicode-)
+* [7.1.Javascript-unicode-](https://github.com/Incrementis/Javascript-unicode-)<details><summary>Description</summary>Testing unicode characters with ANSI and UTF-8  <br><hr> <img src="https://github.com/Incrementis/Javascript-unicode-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ## Chapter 2
 ### Item 8 & Item 9
