@@ -38,7 +38,8 @@ STILL IN WORK!!
 * [3.5.Javascript-truthiness-undefined-](https://github.com/Incrementis/Javascript-truthiness-undefined-)<details><summary>Description</summary>Checking how undefined string and number variables handles truthiness  <br><hr> <img src="https://github.com/Incrementis/Javascript-truthiness-undefined-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 4
-* [4.1.Javascript-object-and-primitive-strings-](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/tree/master)
+* [4.1.Javascript-object-and-primitive-strings-](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/tree/master)<details><summary>Description</summary>Comparing primitive string with object string <br><hr> <img src="https://github.com/Incrementis/Javascript-object-and-primitive-strings-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+
 
 ### Item 5
 * [5.1.Javascript-comparison-equal-operators-](https://github.com/Incrementis/Javascript-comparison-equal-operators-)
