@@ -28,7 +28,7 @@ STILL IN WORK!!
 * [1.4.Javascript-wrapping-strict-mode-](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)<details><summary>Description</summary>Wrapping the body of two js files to achieve safe strict mode use</details>
 
 ### Item 2
-* [2.1.Javascript-floating-point-overview-](https://github.com/Incrementis/Javascript-floating-point-overview-)
+* [2.1.Javascript-floating-point-overview-](https://github.com/Incrementis/Javascript-floating-point-overview-)<details><summary>Description</summary>Calculates bits to integer, integer to bits and some interesting floating point examples. Check the wiki for detailed information!  <br> <img src="https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg"> </details>
 
 ### Item 3
 * [3.1.Javascript-overloaded-plus-operator-](https://github.com/Incrementis/Javascript-overloaded-plus-operator-)
