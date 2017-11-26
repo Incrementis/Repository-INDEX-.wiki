@@ -28,14 +28,14 @@ STILL IN WORK!!
 * [1.4.Javascript-wrapping-strict-mode-](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)<details><summary>Description</summary>Wrapping the body of two js files to achieve safe strict mode use</details>
 
 ### Item 2
-* [2.1.Javascript-floating-point-overview-](https://github.com/Incrementis/Javascript-floating-point-overview-)<details><summary>Description</summary>Calculates bits to integer, integer to bits and some interesting floating point examples. Check the wiki for detailed information!  <br> <img src="https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg"> </details>
+* [2.1.Javascript-floating-point-overview-](https://github.com/Incrementis/Javascript-floating-point-overview-)<details><summary>Description</summary>Calculates bits to integer, integer to bits and some interesting floating point examples. Check the wiki for detailed information!  <br><hr> <img src="https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg"> <hr> </details>
 
 ### Item 3
-* [3.1.Javascript-overloaded-plus-operator-](https://github.com/Incrementis/Javascript-overloaded-plus-operator-)
-* [3.2.Javascript-bitwise-operations-with-string-inputs-](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-)
-* [3.3.Javascript-NaN-](https://github.com/Incrementis/Javascript-NaN-)
-* [3.4.Javascript-valueOf-and-toString-](https://github.com/Incrementis/Javascript-valueOf-and-toString-)
-* [3.5.Javascript-truthiness-undefined-](https://github.com/Incrementis/Javascript-truthiness-undefined-)
+* [3.1.Javascript-overloaded-plus-operator-](https://github.com/Incrementis/Javascript-overloaded-plus-operator-)<details><summary>Description</summary>Shows the overloaded options of the operator +   <br><hr> <img src="https://github.com/Incrementis/Javascript-overloaded-plus-operator-/blob/master/wiki_images/Figure2.jpg"> <hr> </details>
+* [3.2.Javascript-bitwise-operations-with-string-inputs-](https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-)<details><summary>Description</summary>Shows that string numbers are converted internally to integers when using specific bitwise operations <br><hr> <img src="https://github.com/Incrementis/Javascript-bitwise-operations-with-string-inputs-/blob/master/wiki_images/Figure2.jpg"> <hr> </details>
+* [3.3.Javascript-NaN-](https://github.com/Incrementis/Javascript-NaN-)<details><summary>Description</summary>Checking if e.g. an object or variable is NaN <br><hr> <img src="https://github.com/Incrementis/Javascript-NaN-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
+* [3.4.Javascript-valueOf-and-toString-](https://github.com/Incrementis/Javascript-valueOf-and-toString-)<details><summary>Description</summary> Checking which of those two functions is prioritized when using plus operator </details>
+* [3.5.Javascript-truthiness-undefined-](https://github.com/Incrementis/Javascript-truthiness-undefined-)<details><summary>Description</summary>Checking how undefined string and number variables handles truthiness  <br><hr> <img src="https://github.com/Incrementis/Javascript-truthiness-undefined-/blob/master/wiki_images/Figure1.jpg"> <hr> </details>
 
 ### Item 4
 * [4.1.Javascript-object-and-primitive-strings-](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/tree/master)
