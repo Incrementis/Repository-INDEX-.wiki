@@ -16,6 +16,8 @@ _**Basic requirements:**_
 * Basic knowledge in programming (What is a "function, loop, if-statement, data type, variable)
 
 
+ [END OF PAGE :arrow_down:](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/_edit#item-24)
+
 STILL IN WORK!!
 
 <br>
@@ -118,3 +120,6 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 * [23.1.Javascript-shifting-](https://github.com/Incrementis/Javascript-shifting-)<details><summary>Description</summary>Using the javascript method "shift" in a marginal and unimproved tic tac toe game <br><hr> <img src="https://github.com/Incrementis/Javascript-shifting-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 * [23.2.Javascript-slicing-](https://github.com/Incrementis/Javascript-slicing-)<details><summary>Description</summary>Visualizing the javascript method "slice" by slicing a cake into slices  <br><hr> <img src="https://github.com/Incrementis/Javascript-slicing-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 * [23.3.Javascript-modifying-arguments-object-](https://github.com/Incrementis/Javascript-modifying-arguments-object-)<details><summary>Description</summary>Converting the js object "arguments" into an array <br><hr> <img src="https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-/blob/master/wiki_images/Figure1.png"> <hr> </details>
+
+### Item 24
+* [24.1.Javascript-save-arguments-into-a-variable-](https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-)<details><summary>Description</summary>Saving the object "arguments" to a variable for realizing recylable parameters <br><hr> <img src="https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
