@@ -125,4 +125,4 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 * [24.1.Javascript-save-arguments-into-a-variable-](https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-)<details><summary>Description</summary>Saving the object "arguments" to a variable for realizing recylable parameters <br><hr> <img src="https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
 
- [:arrow_up:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-1)
+ [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-1)
