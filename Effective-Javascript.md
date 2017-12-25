@@ -11,6 +11,7 @@ Please, feel free to use them^^!
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
  * [Notepad++](https://notepad-plus-plus.org/) for coding
  * [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing
+ * [UnFREEz 2.1](http://www.whitsoftdev.com/unfreez/) for generating animated GIFs
 
 _**Basic requirements:**_
 * Basic knowledge in [HTML](https://www.w3schools.com/html/)
