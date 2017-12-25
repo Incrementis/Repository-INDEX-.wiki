@@ -16,7 +16,7 @@ _**Basic requirements:**_
 * Basic knowledge in programming (What is a "function, loop, if-statement, data type, variable)
 
 
- [END OF PAGE :arrow_down:](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/_edit#item-24)
+ [END OF PAGE :arrow_down:](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-24)
 
 STILL IN WORK!!
 
