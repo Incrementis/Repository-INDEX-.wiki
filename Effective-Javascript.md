@@ -5,6 +5,8 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
+ [:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-24)
+
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
  * [Notepad++](https://notepad-plus-plus.org/) for coding
@@ -15,8 +17,6 @@ _**Basic requirements:**_
 * Basic knowledge in [HTML style](https://www.w3schools.com/html/html_styles.asp)
 * Basic knowledge in programming (What is a "function, loop, if-statement, data type, variable)
 
-
- [END OF PAGE :arrow_down:](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-24)
 
 STILL IN WORK!!
 
@@ -123,3 +123,6 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 
 ### Item 24
 * [24.1.Javascript-save-arguments-into-a-variable-](https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-)<details><summary>Description</summary>Saving the object "arguments" to a variable for realizing recylable parameters <br><hr> <img src="https://github.com/Incrementis/Javascript-save-arguments-into-a-variable-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+
+
+ [:arrow_up:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-1)
