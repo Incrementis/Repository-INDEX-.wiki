@@ -1,1 +1,9 @@
+In here, there will be or are stored a collection of repositories which temporarily or permanently have not any genus.
+
 STILL IN WORK!!
+
+* [Ask-me-anything-](https://github.com/Incrementis/Ask-me-anything-)<details><summary>Description</summary>
+Have questions to ask me directly? Try out my AMA!</details> 
+* [CNN-steps-simplified-](https://github.com/Incrementis/CNN-steps-simplified-)<details><summary>Description</summary>
+Feedforward visualisation of CNN Layers - <strong>ON PAUSE undefinitely, due to real life challenges!</strong> </details> 
+
