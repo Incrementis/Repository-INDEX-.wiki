@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-25)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-25)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -128,4 +128,4 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 ### Item 25
 * [25.1.Javascript-binding-](https://github.com/Incrementis/Javascript-binding-)<details><summary>Description</summary>Explaining with the help of js "forEach" method and a puzzle as content the use of the js method "bind"  <br><hr> <img src="https://github.com/Incrementis/Javascript-binding-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
-[:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript/#item-1)
+[:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
