@@ -128,4 +128,7 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 ### Item 25
 * [25.1.Javascript-binding-](https://github.com/Incrementis/Javascript-binding-)<details><summary>Description</summary>Explaining with the help of js "forEach" method and a puzzle as content the use of the js method "bind"  <br><hr> <img src="https://github.com/Incrementis/Javascript-binding-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
+### Item 26
+* [26.1.Javascript-bind-and-curry-](https://github.com/Incrementis/Javascript-bind-and-curry-)<details><summary>Description</summary>Using currying with the help of the javascript method "bind" <br><hr> <img src="https://github.com/Incrementis/Javascript-bind-and-curry-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
