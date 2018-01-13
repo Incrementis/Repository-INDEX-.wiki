@@ -1,3 +1,6 @@
+Here should be a list of all the sources which were used in the mini projects, made with the help of the book "_**Effective JavaScript 68 Specific Ways to Harness the Power of JavaScript by David Herman**_".
+
+ 
 STILL IN WORK!!
 
 | Source        | Brief Description   | Project(s) |
