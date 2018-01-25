@@ -15,16 +15,16 @@ STILL IN WORK!!
 |[The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (No Excuses!)](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/) by Joe Spolsky|Article/Blog|[7.1](https://github.com/Incrementis/Javascript-unicode-/wiki)|
 |[Unicode and JavaScript](http://2ality.com/2013/09/javascript-unicode.html) by Dr. Axel Rauschmayer|Article/Blog|[7.1](https://github.com/Incrementis/Javascript-unicode-/wiki)|
 |Superscript 1 - [What is a byte-order mark?](https://www.w3.org/International/questions/qa-byte-order-mark.en) by Richard Ishida, W3C|FAQ|[7.1](https://github.com/Incrementis/Javascript-unicode-/wiki)|
-|[Unsplash](https://unsplash.com)|Free Licence Pictures|[11.3](https://github.com/Incrementis/Javascript-closures-fact-three-/wiki)|
+|[Unsplash](https://unsplash.com)|Free Licence Pictures|[11.3](https://github.com/Incrementis/Javascript-closures-fact-three-/wiki),[20.1](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/wiki),[20.2](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki),[20.2](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki)|
 |[goodreads](https://www.goodreads.com/quotes)|Quotes|[13.1](https://github.com/Incrementis/Javascript-IFFE-and-local-scopes-/wiki)|
-|[Is there a way to get colored text in Github Flavored Markdown?](https://stackoverflow.com/questions/23904274/is-there-a-way-to-get-colored-text-in-github-flavored-markdown) asked by Roman A. Taycher and answered by Brett Zamir|Stackoverflow|[(16&17).1](https://github.com/Incrementis/Javascript-function-eval-/wiki)|
+|[Is there a way to get colored text in Github Flavored Markdown?](https://stackoverflow.com/questions/23904274/is-there-a-way-to-get-colored-text-in-github-flavored-markdown) asked by Roman A. Taycher and answered by Brett Zamir|Stackoverflow|[(16&17).1](https://github.com/Incrementis/Javascript-function-eval-/wiki), [18.2](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki)|
 |Perfection Kills - [Global eval. What are the options?](http://perfectionkills.com/global-eval-what-are-the-options/) by kangax|Article/Blog|[(16&17).1](https://github.com/Incrementis/Javascript-function-eval-/wiki)|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
+|[short-funny.com](http://www.short-funny.com/sarcasm-black-humor.php)|Humor/Jokes|[18.1](https://github.com/Incrementis/Javascript-function-method-constructor-call-/wiki)
+|[Keeping Track of "This" in JavaScript](https://www.youtube.com/watch?v=JduQUNn7L4w) by O'Reilly|Youtube|[18.2](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki)|
+|[Dictionary Object](https://msdn.microsoft.com/en-us/library/x4k5wbx4%28v=vs.84%29.aspx) by Microsoft|Documentation|[20.1](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/wiki)|
+|[ASP Dictionary Object](https://www.w3schools.com/ASp/asp_ref_dictionary.asp) by W3Schools|Documentation|[20.1](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/wiki)|
+|[Two ways of clearing an array in JavaScript](http://2ality.com/2012/12/clear-array.html) by Dr. Axel Rauschmayer|Article/Blog|[20.2](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki)|
+|[Why would you pass 'null' to 'apply' or 'call'?](https://stackoverflow.com/questions/33640079/why-would-you-pass-null-to-apply-or-call) asked by Antonio Pavicevac-Ortiz and answered by Christos |Stackoverflow|[21.1](https://github.com/Incrementis/Javascript-use-of-apply-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
