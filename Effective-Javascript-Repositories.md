@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-26)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-27)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -130,5 +130,8 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 
 ### Item 26
 * [26.1.Javascript-bind-and-curry-](https://github.com/Incrementis/Javascript-bind-and-curry-)<details><summary>Description</summary>Using currying with the help of the javascript method "bind" <br><hr> <img src="https://github.com/Incrementis/Javascript-bind-and-curry-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+
+### Item 27
+* [27.1.Javascript-closures-over-strings-](https://github.com/Incrementis/Javascript-closures-over-strings-)<details><summary>Description</summary>Using a very simplified benchmark to show why it is not always effective to use string as code <br><hr> <img src="https://github.com/Incrementis/Javascript-closures-over-strings-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
