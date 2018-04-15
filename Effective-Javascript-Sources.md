@@ -30,9 +30,9 @@ STILL IN WORK!!
 |Javascript`s method [_**map**_ by MDN Web docs](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Array/map) |Documentation|[26.1](https://github.com/Incrementis/Javascript-bind-and-curry-/wiki)|
 |[Will YouTube Ever Run Out Of Video IDs?](https://www.youtube.com/watch?v=gocwRvLhDf8) by Tom Scott|Youtube|[26.1](https://github.com/Incrementis/Javascript-bind-and-curry-/wiki)|
 |[The Sad Tragedy of Micro-Optimization Theater](https://blog.codinghorror.com/the-sad-tragedy-of-micro-optimization-theater/) written by Jeff Atwood |Article/Blog|[26.1](https://github.com/Incrementis/Javascript-bind-and-curry-/wiki)|
-|d|d|d|
-|d|d|d|
-|d|d|d|
+|[Location reload() Method](https://www.w3schools.com/jsref/met_loc_reload.asp) by W3Schools|Documentation|[28.1](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
+|[Edit and save a file locally with JS](https://stackoverflow.com/questions/34034475/edit-and-save-a-file-locally-with-js) asked by Pascal Boutin answered by guest271314|Stackoverflow|[28.1](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
+|[Blob](https://developer.mozilla.org/de/docs/Web/API/Blob) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[28.1](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
