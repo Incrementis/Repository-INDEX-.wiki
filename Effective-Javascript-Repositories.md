@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-28)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-29)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -136,5 +136,8 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 
 ### Item 28
 * [28.1.Javascript-output-code-as-string-](https://github.com/Incrementis/Javascript-output-code-as-string-)<details><summary>Description</summary>Using javascript`s "toString" function to output code as string  <br><hr> <img src="https://github.com/Incrementis/Javascript-output-code-as-string-/blob/master/wiki_images/Figure2.gif"> <hr> </details>
+
+### Item 29
+* [29.1.Javascript-recursion-with-arguments.callee-](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-)<details><summary>Description</summary>Using the js property "arguments.callee" to implement the Fibonacci sequence <br><hr> <img src="https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
