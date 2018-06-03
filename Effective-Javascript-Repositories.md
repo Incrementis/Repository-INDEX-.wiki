@@ -139,5 +139,6 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 
 ### Item 29
 * [29.1.Javascript-recursion-with-arguments.callee-](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-)<details><summary>Description</summary>Using the js property "arguments.callee" to implement the Fibonacci sequence <br><hr> <img src="https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+* [29.2.Javascript-stack-trace-with-caller-](https://github.com/Incrementis/Javascript-stack-trace-with-caller-)<details><summary>Description</summary>Showing a limited possibility of stack tracing with function property "caller"  <br><hr> <img src="https://github.com/Incrementis/Javascript-stack-trace-with-caller-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
