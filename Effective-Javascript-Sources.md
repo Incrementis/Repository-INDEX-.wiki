@@ -36,7 +36,7 @@ STILL IN WORK!!
 |Javascript`s property [_**arguments.callee**_ by MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments/callee)|Documentation|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
 |[Program for Fibonacci numbers](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/) by [GeeksForGeek](https://www.geeksforgeeks.org/about/)|Post|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
 |[Get number of digits with JavaScript](https://stackoverflow.com/questions/14879691/get-number-of-digits-with-javascript) asked by bit4fox and answered by VisioN|Stackoverflow|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
-|d|d|d|
+|[What and where are the stack and heap?](https://stackoverflow.com/questions/79923/what-and-where-are-the-stack-and-heap) asked by mattshane and answered by Jeff Hill|Stackoverflow|[29.2](https://github.com/Incrementis/Javascript-stack-trace-with-caller-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
