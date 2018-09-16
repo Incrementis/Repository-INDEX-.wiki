@@ -143,6 +143,6 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 
 ## Chapter 4
 ### Item 30
-* [30.1.Javascript-prototype-and-instance-](https://github.com/Incrementis/Javascript-prototype-and-instance-)<details><summary>Description</summary>Using prototype and inheriting properties using an instance <br><hr> <img src="#"> <hr> </details>
+* [30.1.Javascript-prototype-and-instance-](https://github.com/Incrementis/Javascript-prototype-and-instance-)<details><summary>Description</summary>Using prototype and inheriting properties using an instance <br><hr> <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
