@@ -37,9 +37,9 @@ STILL IN WORK!!
 |[Program for Fibonacci numbers](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/) by [GeeksForGeek](https://www.geeksforgeeks.org/about/)|Post|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
 |[Get number of digits with JavaScript](https://stackoverflow.com/questions/14879691/get-number-of-digits-with-javascript) asked by bit4fox and answered by VisioN|Stackoverflow|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
 |[What and where are the stack and heap?](https://stackoverflow.com/questions/79923/what-and-where-are-the-stack-and-heap) asked by mattshane and answered by Jeff Hill|Stackoverflow|[29.2](https://github.com/Incrementis/Javascript-stack-trace-with-caller-/wiki)|
-|d|d|d|
-|d|d|d|
-|d|d|d|
+|[delete Operator](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Operators/delete) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
+|[Javascript Prototype inheritance Explained ( tutorial Part1)](https://www.youtube.com/watch?v=7oNWNlMrkpc) by techsith|Youtube|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
+|[What's the difference between console.dir and console.log?](https://stackoverflow.com/questions/11954152/whats-the-difference-between-console-dir-and-console-log) asked by Drew Noakes and answered by apsillers|Stackoverflow|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
