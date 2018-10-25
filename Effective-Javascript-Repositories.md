@@ -145,7 +145,7 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 ### Item 30
 * [30.1.Javascript-prototype-and-instance-](https://github.com/Incrementis/Javascript-prototype-and-instance-)<details><summary>Description</summary>Using prototype and inheriting properties using an instance <br><hr> <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
-## Item 31 & Item 32
+### Item 31 & Item 32
 * [(31 & 32).1.Javascript-operator-in-](https://github.com/Incrementis/Javascript-operator-in-)<details><summary>Description</summary>
 Using operator "in" within a very simplified math guessing game <br><hr> <img src="https://github.com/Incrementis/Javascript-operator-in-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
