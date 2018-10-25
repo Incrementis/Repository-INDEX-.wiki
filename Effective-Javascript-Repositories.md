@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-30)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#Item-31-&-Item-32)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -144,5 +144,10 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 ## Chapter 4
 ### Item 30
 * [30.1.Javascript-prototype-and-instance-](https://github.com/Incrementis/Javascript-prototype-and-instance-)<details><summary>Description</summary>Using prototype and inheriting properties using an instance <br><hr> <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png"> <hr> </details>
+
+## Item 31 & Item 32
+* [(31 & 32).1.Javascript-operator-in-](https://github.com/Incrementis/Javascript-operator-in-)<details><summary>Description</summary>
+Using operator "in" within a very simplified math guessing game <br><hr> <img src="https://github.com/Incrementis/Javascript-operator-in-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
