@@ -40,7 +40,7 @@ STILL IN WORK!!
 |[delete Operator](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Operators/delete) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki), [(31&32).1](https://github.com/Incrementis/Javascript-operator-in-/wiki)|
 |[Javascript Prototype inheritance Explained ( tutorial Part1)](https://www.youtube.com/watch?v=7oNWNlMrkpc) by techsith|Youtube|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
 |[What's the difference between console.dir and console.log?](https://stackoverflow.com/questions/11954152/whats-the-difference-between-console-dir-and-console-log) asked by Drew Noakes and answered by apsillers|Stackoverflow|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
-|d|d|d|
+|[delete Operator](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Operators/delete) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).1](https://github.com/Incrementis/Javascript-operator-in-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
