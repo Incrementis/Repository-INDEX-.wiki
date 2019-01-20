@@ -148,6 +148,7 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 ### Item 31 & Item 32
 * [(31 & 32).1.Javascript-operator-in-](https://github.com/Incrementis/Javascript-operator-in-)<details><summary>Description</summary>
 Using operator "in" within a very simplified math guessing game <br><hr> <img src="https://github.com/Incrementis/Javascript-operator-in-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
-
+* [(31 & 32).2.Javascript-operator-in-](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy)<details><summary>Description</summary>
+Showing the prototype hierarchy with a tree diagramm and explaining within the wiki getPrototypeOf and __proto__ <br><hr> <img src="#"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
