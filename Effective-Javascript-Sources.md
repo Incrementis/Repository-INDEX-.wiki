@@ -41,14 +41,14 @@ STILL IN WORK!!
 |[Javascript Prototype inheritance Explained ( tutorial Part1)](https://www.youtube.com/watch?v=7oNWNlMrkpc) by techsith|Youtube|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
 |[What's the difference between console.dir and console.log?](https://stackoverflow.com/questions/11954152/whats-the-difference-between-console-dir-and-console-log) asked by Drew Noakes and answered by apsillers|Stackoverflow|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
 |[delete Operator](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Operators/delete) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).1](https://github.com/Incrementis/Javascript-operator-in-/wiki)|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
+|[javascript prototype inheritance explained ( tutorial part-2)](https://www.youtube.com/watch?v=uIlj6_z_wL8) by techsith|Youtube|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[Javascript Tutorial Prototype Constructors Ep25](https://www.youtube.com/watch?v=fvmMxMGUEnQ) by Avelx|Youtube|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[Why is it necessary to set the prototype constructor?](https://stackoverflow.com/questions/8453887/why-is-it-necessary-to-set-the-prototype-constructor) asked by trinth and answered by Wayne Burkett|Stackoverflow|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[Object.create()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[HTML DOM cloneNode() Method](https://www.w3schools.com/jsref/met_node_clonenode.asp) by W3Schools|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[How do I loop through or enumerate a JavaScript object?](https://stackoverflow.com/questions/684672/how-do-i-loop-through-or-enumerate-a-javascript-object) asked by Tanmoy and answered by levik|Stackoverflow|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[Object.getOwnPropertyNames()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
