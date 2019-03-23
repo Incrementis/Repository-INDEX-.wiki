@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-31--item-32)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-33)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -150,5 +150,10 @@ Showing a small extract about the keyword "this" <br><hr> <img src="https://gith
 Using operator "in" within a very simplified math guessing game <br><hr> <img src="https://github.com/Incrementis/Javascript-operator-in-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 * [(31 & 32).2.Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy)<details><summary>Description</summary>
 Showing the prototype hierarchy with a tree diagramm and explaining within the wiki getPrototypeOf and __proto__ <br><hr> <img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+
+### Item 33
+* [33.1.Javascript-operator-in-](https://github.com/Incrementis/Javascript-new-agnostic)<details><summary>Description</summary>
+Showing what could happened if keyword new is not used when creating an instance  <br><hr> <img src="https://github.com/Incrementis/Javascript-new-agnostic/blob/master/wiki_images/Figure1.png"> <hr> </details>
+
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
