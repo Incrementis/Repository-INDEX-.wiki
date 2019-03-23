@@ -152,7 +152,7 @@ Using operator "in" within a very simplified math guessing game <br><hr> <img sr
 Showing the prototype hierarchy with a tree diagramm and explaining within the wiki getPrototypeOf and __proto__ <br><hr> <img src="https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
 ### Item 33
-* [33.1.Javascript-operator-in-](https://github.com/Incrementis/Javascript-new-agnostic)<details><summary>Description</summary>
+* [33.1.Javascript-new-agnostic](https://github.com/Incrementis/Javascript-new-agnostic)<details><summary>Description</summary>
 Showing what could happened if keyword new is not used when creating an instance  <br><hr> <img src="https://github.com/Incrementis/Javascript-new-agnostic/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 
