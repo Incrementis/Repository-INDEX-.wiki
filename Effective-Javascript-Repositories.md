@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-33)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-34)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -154,6 +154,10 @@ Showing the prototype hierarchy with a tree diagramm and explaining within the w
 ### Item 33
 * [33.1.Javascript-new-agnostic](https://github.com/Incrementis/Javascript-new-agnostic)<details><summary>Description</summary>
 Showing what could happened if keyword new is not used when creating an instance  <br><hr> <img src="https://github.com/Incrementis/Javascript-new-agnostic/blob/master/wiki_images/Figure1.png"> <hr> </details>
+
+### Item 34
+* [34.1.Javascript-methods-on-prototypes-](https://github.com/Incrementis/Javascript-new-agnostic)<details><summary>Description</summary>
+Shows the difference in memory usage between storing methods on prototypes and directly in instances<br><hr> <img src="https://github.com/Incrementis/Javascript-methods-on-prototypes-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
