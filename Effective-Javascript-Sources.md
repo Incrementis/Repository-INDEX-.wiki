@@ -25,7 +25,7 @@ STILL IN WORK!!
 |[Keeping Track of "This" in JavaScript](https://www.youtube.com/watch?v=JduQUNn7L4w) by O'Reilly|Youtube|[18.2](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki)|
 |[Dictionary Object](https://msdn.microsoft.com/en-us/library/x4k5wbx4%28v=vs.84%29.aspx) by Microsoft|Documentation|[20.1](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/wiki)|
 |[ASP Dictionary Object](https://www.w3schools.com/ASp/asp_ref_dictionary.asp) by W3Schools|Documentation|[20.1](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/wiki)|
-|[Two ways of clearing an array in JavaScript](http://2ality.com/2012/12/clear-array.html) by Dr. Axel Rauschmayer|Article/Blog|[20.2](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki),[25.1](https://github.com/Incrementis/Javascript-binding-/wiki), [29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
+|[Two ways of clearing an array in JavaScript](http://2ality.com/2012/12/clear-array.html) by Dr. Axel Rauschmayer|Article/Blog|[20.2](https://github.com/Incrementis/Javascript-call-methods-with-call-/wiki),[25.1](https://github.com/Incrementis/Javascript-binding-/wiki), [29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki), [34.1](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)|
 |[Why would you pass 'null' to 'apply' or 'call'?](https://stackoverflow.com/questions/33640079/why-would-you-pass-null-to-apply-or-call) asked by Antonio Pavicevac-Ortiz and answered by Christos |Stackoverflow|[21.1](https://github.com/Incrementis/Javascript-use-of-apply-/wiki)|
 |[Array.prototype.slice()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[23.2](https://github.com/Incrementis/Javascript-slicing-/wiki)|
 |[Check if two arrays or objects are equal with JavaScript](https://gomakethings.com/check-if-two-arrays-or-objects-are-equal-with-javascript/) by [Chris Ferdinandi](https://gomakethings.com/about/)|Article/Blog|[25.1](https://github.com/Incrementis/Javascript-binding-/wiki)|
@@ -51,9 +51,9 @@ STILL IN WORK!!
 |[Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
 |[How do I loop through or enumerate a JavaScript object?](https://stackoverflow.com/questions/684672/how-do-i-loop-through-or-enumerate-a-javascript-object) asked by Tanmoy and answered by levik|Stackoverflow|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
 |[Object.getOwnPropertyNames()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
-|d|d|d|
-|d|d|d|
-|d|d|d|
+|[Memory Terminology ](https://developers.google.com/web/tools/chrome-devtools/memory-problems/memory-101) by [Meggin Kearney](https://developers.google.com/web/resources/contributors/megginkearney)|Documentation|[34.1](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)|
+|[The Breakpoint Ep. 8: Memory Profiling with Chrome DevTools](https://www.youtube.com/watch?v=L3ugr9BJqIs) by Google Developers|Youtube|[34.1](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)|
+|[How to Use Incognito Windows in Chrome](https://www.laptopmag.com/articles/how-to-use-incognito-windows-in-chrome) by  Daniel P. Howley, LAPTOP Senior Writer|Article|[34.1](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
