@@ -156,7 +156,7 @@ Showing the prototype hierarchy with a tree diagramm and explaining within the w
 Showing what could happened if keyword new is not used when creating an instance  <br><hr> <img src="https://github.com/Incrementis/Javascript-new-agnostic/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 ### Item 34
-* [34.1.Javascript-methods-on-prototypes-](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)<details><summary>Description</summary>
+* [34.1.Javascript-methods-on-prototypes-](https://github.com/Incrementis/Javascript-methods-on-prototypes-)<details><summary>Description</summary>
 Shows the difference in memory usage between storing methods on prototypes and directly in instances<br><hr> <img src="https://github.com/Incrementis/Javascript-methods-on-prototypes-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 
