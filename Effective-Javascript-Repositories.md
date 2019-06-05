@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-34)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-35)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -159,5 +159,8 @@ Showing what could happened if keyword new is not used when creating an instance
 * [34.1.Javascript-methods-on-prototypes-](https://github.com/Incrementis/Javascript-methods-on-prototypes-)<details><summary>Description</summary>
 Shows the difference in memory usage between storing methods on prototypes and directly in instances<br><hr> <img src="https://github.com/Incrementis/Javascript-methods-on-prototypes-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
+### Item 35
+* [35.1.Javascript-getOwnPropertyNames-and-Object.keys-](https://github.com/Incrementis/Javascript-methods-on-prototypes-)<details><summary>Description</summary>
+SShows a difference between getOwnPropertyNames and Object.keys<br><hr> <img src="https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
