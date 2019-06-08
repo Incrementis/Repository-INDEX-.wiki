@@ -161,6 +161,6 @@ Shows the difference in memory usage between storing methods on prototypes and d
 
 ### Item 35
 * [35.1.Javascript-getOwnPropertyNames-and-Object.keys-](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-)<details><summary>Description</summary>
-SShows a difference between getOwnPropertyNames and Object.keys<br><hr> <img src="https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+Shows a difference between getOwnPropertyNames and Object.keys<br><hr> <img src="https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
