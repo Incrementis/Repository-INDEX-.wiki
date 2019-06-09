@@ -34,12 +34,12 @@ STILL IN WORK!!
 |[The Sad Tragedy of Micro-Optimization Theater](https://blog.codinghorror.com/the-sad-tragedy-of-micro-optimization-theater/) written by Jeff Atwood |Article/Blog|[26.1](https://github.com/Incrementis/Javascript-bind-and-curry-/wiki)|
 |[Location reload() Method](https://www.w3schools.com/jsref/met_loc_reload.asp) by W3Schools|Documentation|[28.1](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
 |[Edit and save a file locally with JS](https://stackoverflow.com/questions/34034475/edit-and-save-a-file-locally-with-js) asked by Pascal Boutin answered by guest271314|Stackoverflow|[28.1](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
-|[Blob](https://developer.mozilla.org/de/docs/Web/API/Blob) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[28.1](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
+|[Blob](https://developer.mozilla.org/en/docs/Web/API/Blob) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[28.1](https://github.com/Incrementis/Javascript-output-code-as-string-/wiki)|
 |Javascript`s property [_**arguments.callee**_ by MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments/callee)|Documentation|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
 |[Program for Fibonacci numbers](https://www.geeksforgeeks.org/program-for-nth-fibonacci-number/) by [GeeksForGeek](https://www.geeksforgeeks.org/about/)|Post|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
 |[Get number of digits with JavaScript](https://stackoverflow.com/questions/14879691/get-number-of-digits-with-javascript) asked by bit4fox and answered by VisioN|Stackoverflow|[29.1](https://github.com/Incrementis/Javascript-recursion-with-arguments.callee-/wiki)|
 |[What and where are the stack and heap?](https://stackoverflow.com/questions/79923/what-and-where-are-the-stack-and-heap) asked by mattshane and answered by Jeff Hill|Stackoverflow|[29.2](https://github.com/Incrementis/Javascript-stack-trace-with-caller-/wiki)|
-|[delete Operator](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Operators/delete) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki), [(31&32).1](https://github.com/Incrementis/Javascript-operator-in-/wiki)|
+|[delete Operator](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/delete) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki), [(31&32).1](https://github.com/Incrementis/Javascript-operator-in-/wiki)|
 |[Javascript Prototype inheritance Explained ( tutorial Part1)](https://www.youtube.com/watch?v=7oNWNlMrkpc) by techsith|Youtube|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
 |[What's the difference between console.dir and console.log?](https://stackoverflow.com/questions/11954152/whats-the-difference-between-console-dir-and-console-log) asked by Drew Noakes and answered by apsillers|Stackoverflow|[30.1](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki)|
 |[delete Operator](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Operators/delete) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).1](https://github.com/Incrementis/Javascript-operator-in-/wiki)|
@@ -50,16 +50,15 @@ STILL IN WORK!!
 |[HTML DOM cloneNode() Method](https://www.w3schools.com/jsref/met_node_clonenode.asp) by W3Schools|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
 |[Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
 |[How do I loop through or enumerate a JavaScript object?](https://stackoverflow.com/questions/684672/how-do-i-loop-through-or-enumerate-a-javascript-object) asked by Tanmoy and answered by levik|Stackoverflow|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
-|[Object.getOwnPropertyNames()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki)|
+|[Object.getOwnPropertyNames()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[(31&32).2](https://github.com/Incrementis/Javascript-getPrototypeOf-__proto__-and-prototype-hierarchy/wiki),[35.1](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)|
 |[Memory Terminology ](https://developers.google.com/web/tools/chrome-devtools/memory-problems/memory-101) by [Meggin Kearney](https://developers.google.com/web/resources/contributors/megginkearney)|Documentation|[34.1](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)|
 |[The Breakpoint Ep. 8: Memory Profiling with Chrome DevTools](https://www.youtube.com/watch?v=L3ugr9BJqIs) by Google Developers|Youtube|[34.1](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)|
 |[How to Use Incognito Windows in Chrome](https://www.laptopmag.com/articles/how-to-use-incognito-windows-in-chrome) by  Daniel P. Howley, LAPTOP Senior Writer|Article|[34.1](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
-|d|d|d|
+|[Object​.keys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[35.1](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)|
+|[Object​.define​Property](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[35.1](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)|
+|[File​Reader](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[35.1](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)|
+|[JavaScript FileReader](https://www.youtube.com/watch?v=-AR-6X_98rM) by Kyle Robinson Young|Youtube|[35.1](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)|
+|[Regular Expressions patterns](http://www.javascriptkit.com/javatutors/redev2.shtml) Copyright (c) 2016 [JavaScript Kit](http://www.javascriptkit.com/)|Documentation|[35.1](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
