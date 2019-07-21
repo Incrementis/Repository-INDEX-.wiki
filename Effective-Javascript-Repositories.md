@@ -162,5 +162,8 @@ Shows the difference in memory usage between storing methods on prototypes and d
 ### Item 35
 * [35.1.Javascript-getOwnPropertyNames-and-Object.keys-](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-)<details><summary>Description</summary>
 Shows a difference between getOwnPropertyNames and Object.keys<br><hr> <img src="https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+* [35.2.Javascript-storing-private-data-](https://github.com/Incrementis/Javascript-storing-private-data-)<details><summary>Description</summary>
+Using closures to store private data<br><hr> <img src="https://github.com/Incrementis/Javascript-storing-private-data-/blob/master/wiki_images/Figure1.png"> <hr> </details>
+
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
