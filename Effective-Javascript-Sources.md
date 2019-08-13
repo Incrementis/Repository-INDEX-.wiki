@@ -62,7 +62,7 @@ STILL IN WORK!!
 |[use-closures-to-store-private-data](https://github.com/dreamapplehappy/effective-javascript/blob/master/chapter-4/use-closures-to-store-private-data.md) by [dreamapplehappy](https://github.com/dreamapplehappy) |GitHub|[35.2](https://github.com/Incrementis/Javascript-storing-private-data-/wiki)|
 |[What is Class Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/) by [Copyright © 1999-2019 by Visual Paradigm. All rights reserved.](https://www.visual-paradigm.com/aboutus/legal.jsp)|Guide|[35.2](https://github.com/Incrementis/Javascript-storing-private-data-/wiki)|
 |[Catacomb Riddles](http://cl56.wikidot.com/catacomb-riddles) - unless otherwise stated, the content of the page is licensed under [Creative Commons Attribution-ShareAlike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/) and Powered by [Wikidot.com](http://www.wikidot.com/)|Wiki|[35.2](https://github.com/Incrementis/Javascript-storing-private-data-/wiki)|
-|[information hiding](https://www.webopedia.com/TERM/I/information_hiding.html) by [Vangie Beal](https://www.webopedia.com/author/Vangie-Beal)|Wiki|35.2](https://github.com/Incrementis/Javascript-storing-private-data-/wiki)|
+|[information hiding](https://www.webopedia.com/TERM/I/information_hiding.html) by [Vangie Beal](https://www.webopedia.com/author/Vangie-Beal)|Wiki|[35.2](https://github.com/Incrementis/Javascript-storing-private-data-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
