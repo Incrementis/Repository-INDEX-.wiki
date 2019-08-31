@@ -65,7 +65,7 @@ STILL IN WORK!!
 |[information hiding](https://www.webopedia.com/TERM/I/information_hiding.html) by [Vangie Beal](https://www.webopedia.com/author/Vangie-Beal)|Wiki|[35.2](https://github.com/Incrementis/Javascript-storing-private-data-/wiki)|
 |Superscript 1 - [ Mutable](https://developer.mozilla.org/en-US/docs/Glossary/Mutable) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
 |[Memory address](https://en.wikipedia.org/wiki/Memory_address) From Wikipedia, the free encyclopedia
-|Wiki|Documentation|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
+|Wiki|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
 |[Markdown syntax for superscript and subscript](https://github.com/getgrav/grav/issues/1672) by [Mahbubur Rahman](https://github.com/iamcrypticcoder)|GitHub|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
 |[CSS calc() Function](https://www.w3schools.com/cssref/func_calc.asp) by W3Schools|Documentation|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
 |[Color table in HEX](http://www.am.uni-duesseldorf.de/de/Links/Tools/farbtabelle.html) by uni-duesseldorf|Documentation|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
