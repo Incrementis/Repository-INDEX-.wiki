@@ -5,7 +5,7 @@ Also they should help to confirm the content of the book and can be used as a pr
 
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-36)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-37)
 
  _**The following tools were used:**_
  * [Google Chrome](https://www.google.com/chrome/browser/desktop/index.html) and its [debugging tools](https://developer.chrome.com/devtools)
@@ -168,5 +168,9 @@ Using closures to store private data<br><hr> <img src="https://github.com/Increm
 ### Item 36
 * [36.1.Javascript-mutable-data-and-prototypes-](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-)<details><summary>Description</summary>
 Showing that mutable data could be problematic when used in prototypes <br><hr> <img src="https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
+
+### Item 37
+* [37.1.Javascript-different-use-of-OR-](https://github.com/Incrementis/Javascript-different-use-of-OR-)<details><summary>Description</summary>
+Contains a trivia game of bet by an interesting use of ||  <br><hr> <img src="https://github.com/Incrementis/Javascript-different-use-of-OR-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
