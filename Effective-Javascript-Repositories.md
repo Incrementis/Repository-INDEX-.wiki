@@ -172,5 +172,7 @@ Showing that mutable data could be problematic when used in prototypes <br><hr> 
 ### Item 37
 * [37.1.Javascript-different-use-of-OR-](https://github.com/Incrementis/Javascript-different-use-of-OR-)<details><summary>Description</summary>
 Contains a trivia game of bet by an interesting use of ||  <br><hr> <img src="https://github.com/Incrementis/Javascript-different-use-of-OR-/blob/master/wiki_images/Figure1.png"> <hr> </details>
+* [37.2.Javascript-methods-split-and-join-](https://github.com/Incrementis/Javascript-methods-split-and-join-)<details><summary>Description</summary>
+Using split and join to dismantle three simple formular of uiniformly accelerated motion <br><hr> <img src="https://github.com/Incrementis/Javascript-methods-split-and-join-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
