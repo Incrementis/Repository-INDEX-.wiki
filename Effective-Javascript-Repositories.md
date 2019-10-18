@@ -12,6 +12,7 @@ Please, feel free to use them^^!
  * [Notepad++](https://notepad-plus-plus.org/) for coding
  * [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing
  * [UnFREEz 2.1](http://www.whitsoftdev.com/unfreez/) for generating animated GIFs
+ * Desktop PC. This means the mini projects were not made nor supported for mobile technology.
 
 _**Basic requirements:**_
 * Basic knowledge in [HTML](https://www.w3schools.com/html/)
