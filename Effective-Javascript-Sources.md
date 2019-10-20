@@ -68,9 +68,10 @@ STILL IN WORK!!
 |[Markdown syntax for superscript and subscript](https://github.com/getgrav/grav/issues/1672) by [Mahbubur Rahman](https://github.com/iamcrypticcoder)|GitHub|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
 |[CSS calc() Function](https://www.w3schools.com/cssref/func_calc.asp) by W3Schools|Documentation|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
 |[Color table in HEX](http://www.am.uni-duesseldorf.de/de/Links/Tools/farbtabelle.html) by uni-duesseldorf|Documentation|[36.1](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/wiki)|
-|d|d|d|
-|d|d|d|
-|d|d|d|
+|[join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[37.2](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
+|[split](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[37.2](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
+|[GeoGebra](https://www.geogebra.org/graphing?lang=en) Copyright © International GeoGebra Institute, 2013, 
+[license](https://www.geogebra.org/license)|GeoGebra|[37.2](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
