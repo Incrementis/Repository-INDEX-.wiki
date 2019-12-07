@@ -6,4 +6,5 @@ STILL IN WORK!!
 Have questions to ask me directly? Try out my AMA!</details> 
 * [CNN-steps-simplified-](https://github.com/Incrementis/CNN-steps-simplified-)<details><summary>Description</summary>
 Feedforward visualisation of CNN Layers - <strong>ON PAUSE undefinitely, due to real life challenges! Highly possible that it won`t be done!</strong> </details> 
-
+* [dear-github-2.0](https://github.com/Incrementis/dear-github-2.0)<details><summary>Description</summary>
+📨 An open letter to GitHub from the maintainers of open source projects</details>
