@@ -71,11 +71,38 @@ STILL IN WORK!!
 |[join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[37.2](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
 |[split](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[37.2](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
 |[GeoGebra](https://www.geogebra.org/graphing?lang=en) Copyright © International GeoGebra Institute|GeoGebra|[37.2](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
-|[Learn Regular Expressions (Regex) - Crash Course for Beginners](https://www.youtube.com/watch?v=ZfQFUJhPqMM) by [freeCodeCamp.org](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ)|d|d|
-|[A guide to JavaScript Regular Expressions](https://flaviocopes.com/javascript-regular-expressions/) by [Flavio Copes](https://flaviocopes.com/)|d|d|
-|[RegExp(GER)](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/RegExp) & [RegExp(ENG)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|d|d|
-|Servomotor on [wikipedia](https://en.wikipedia.org/wiki/Servomotor)|d|d|
-|[console.table](https://developer.mozilla.org/en-US/docs/Web/API/Console/table) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|d|d|
+|[Learn Regular Expressions (Regex) - Crash Course for Beginners](https://www.youtube.com/watch?v=ZfQFUJhPqMM) by [freeCodeCamp.org](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ)|Youtube|[37.3](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/wiki)|
+|[A guide to JavaScript Regular Expressions](https://flaviocopes.com/javascript-regular-expressions/) by [Flavio Copes](https://flaviocopes.com/)|Guide|[37.3](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/wiki)|
+|[RegExp(GER)](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/RegExp) & [RegExp(ENG)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[37.3](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/wiki)|
+|Servomotor on [wikipedia](https://en.wikipedia.org/wiki/Servomotor)|Wiki|[37.3](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/wiki)|
+|[console.table](https://developer.mozilla.org/en-US/docs/Web/API/Console/table) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)|Documentation|[37.3](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/wiki)|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
+|d|d|d|
 |d|d|d|
 |d|d|d|
 |d|d|d|
