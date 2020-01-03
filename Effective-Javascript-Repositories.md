@@ -175,7 +175,7 @@ Showing that mutable data could be problematic when used in prototypes <br><hr> 
 Contains a trivia game of bet by an interesting use of ||  <br><hr> <img src="https://github.com/Incrementis/Javascript-different-use-of-OR-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 * [37.2.Javascript-methods-split-and-join-](https://github.com/Incrementis/Javascript-methods-split-and-join-)<details><summary>Description</summary>
 Using split and join to dismantle three simple formular of uiniformly accelerated motion <br><hr> <img src="https://github.com/Incrementis/Javascript-methods-split-and-join-/blob/master/wiki_images/Figure1.png"> <hr> </details>
-* [37.3.Javascript-RegExp-methods-match-and-test-](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/wiki)<details><summary>Description</summary>
+* [37.3.Javascript-RegExp-methods-match-and-test-](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-)<details><summary>Description</summary>
 Using RegExp methods match and test in a very simple and quiz like regex tester <br><hr> <img src="https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
