@@ -174,7 +174,7 @@ Showing that mutable data could be problematic when used in prototypes <br><hr> 
 * [37.1.Javascript-different-use-of-OR-](https://github.com/Incrementis/Javascript-different-use-of-OR-)<details><summary>Description</summary>
 Contains a trivia game of bet by an interesting use of ||  <br><hr> <img src="https://github.com/Incrementis/Javascript-different-use-of-OR-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 * [37.2.Javascript-methods-split-and-join-](https://github.com/Incrementis/Javascript-methods-split-and-join-)<details><summary>Description</summary>
-Using split and join to dismantle three simple formular of uiniformly accelerated motion <br><hr> <img src="https://github.com/Incrementis/Javascript-methods-split-and-join-/blob/master/wiki_images/Figure1.png"> <hr> </details>
+Using split and join to dismantle three simple formular of uniformly accelerated motion <br><hr> <img src="https://github.com/Incrementis/Javascript-methods-split-and-join-/blob/master/wiki_images/Figure1.png"> <hr> </details>
 * [37.3.Javascript-RegExp-methods-match-and-test-](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-)<details><summary>Description</summary>
 Using RegExp methods match and test in a very simple and quiz like regex tester <br><hr> <img src="https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/blob/master/wiki_images/Figure1.gif"> <hr> </details>
 
