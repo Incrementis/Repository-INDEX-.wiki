@@ -80,7 +80,7 @@ STILL IN WORK!!
 |[Using files from web applications](https://developer.mozilla.org/en-US/docs/Web/API/File/Using_files_from_web_applications) by [MDN Web Docs](https://developer.mozilla.org/en-US/docs/MDN/About)|Documentation|[37.4](https://github.com/Incrementis/Javascript-implict-binding-of-this-/wiki)|
 |[map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) by [MDN Web Docs](https://developer.mozilla.org/en-US/docs/MDN/About)|Documentation|[37.4](https://github.com/Incrementis/Javascript-implict-binding-of-this-/wiki)|
 |[What is lexical scope?](https://stackoverflow.com/questions/1047454/what-is-lexical-scope) asked by Subba Rao and answered by AraK|Stackoverflow|[37.4](https://github.com/Incrementis/Javascript-implict-binding-of-this-/wiki)|
-|d|d|d|
+|[LibreOffice](https://www.libreoffice.org/) by [credits](https://www.libreoffice.org/about-us/credits/)|Software|[37.4](https://github.com/Incrementis/Javascript-implict-binding-of-this-/wiki)|
 |d|d|d|
 |d|d|d|
 |d|d|d|
