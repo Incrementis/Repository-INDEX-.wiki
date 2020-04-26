@@ -18,7 +18,7 @@ _**Basic requirements:**_
 * Basic knowledge in [HTML](https://www.w3schools.com/html/)
 * Basic knowledge in [HTML style](https://www.w3schools.com/html/html_styles.asp)
 * Basic knowledge in programming (What is a "function, loop, if-statement, data type, variable)
-
+* The knowledge gained through the mini-projects mostly builds on one another
 
 STILL IN WORK!!
 
