@@ -1,6 +1,6 @@
 In here, there will be or are stored a collection of repositories which temporarily or permanently have not any genus.
 
-STILL IN WORK!!
+
 
 * [Ask-me-anything-](https://github.com/Incrementis/Ask-me-anything-)<details><summary>Description</summary>
 Have questions to ask me directly? Try out my AMA!</details> 
