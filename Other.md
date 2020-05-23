@@ -8,3 +8,5 @@ Have questions to ask me directly? Try out my AMA!</details>
 Feedforward visualisation of CNN Layers - <strong>ON PAUSE undefinitely, due to real life challenges! Highly possible that it won`t be done!</strong> </details> 
 * [dear-github-2.0](https://github.com/Incrementis/dear-github-2.0)<details><summary>Description</summary>
 📨 An open letter to GitHub from the maintainers of open source projects</details>
+* [ MDN-canvas-tutorial-](https://github.com/Incrementis/MDN-canvas-tutorial-)<details><summary>Description</summary>
+This repository contains undergone MDN canvas tutorial. <strong>It has only private/personal use.</strong></details> 
