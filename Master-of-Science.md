@@ -3,7 +3,7 @@
 The idea of the following collection of repositories is to
 Please, feel free to use them^^! 
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-2)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science#item-2)
 
  _**The following tools were used:**_
 
@@ -25,4 +25,4 @@ STILL IN WORK!!
 ### Item 2
 * [2.1.Javascript-floating-point-overview-](https://github.com/Incrementis/Javascript-floating-point-overview-)<details><summary>Description</summary>Calculates bits to integer, integer to bits and some interesting floating point examples. Check the wiki for detailed information!  <br><hr> <img src="https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg"> <hr> </details>
 
-[:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories/#item-1)
+[:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science#item-1)
