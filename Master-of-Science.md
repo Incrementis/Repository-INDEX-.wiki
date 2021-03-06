@@ -1,4 +1,4 @@
-![ERROR: No image found!](https://github.com/Incrementis/Repository-INDEX-/blob/master/Effective%20Javascript/Boo_Cover.jpg)
+![ERROR: No image found!](https://github.com/Incrementis/Repository-INDEX-/blob/main/Master%20of%20Science/creativeLibrary.png)
 
 The idea of the following collection of repositories is to
 Please, feel free to use them^^! 
