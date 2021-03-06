@@ -16,7 +16,7 @@ SEITE NOCH IN ARBEIT!!
 
 
 ## Projektdetails
-* [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)<details><summary>Description</summary>Checking if the keyword "const" can be used as a synonym for keyword "var" </details>
+* [Master-of-Science-Informatik-Gesamtprojekt-](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects)<details>Enthält Projektplanung und die dazugehörigen Dateien</details>
 
 
 ## Semester 1
