@@ -14,6 +14,11 @@ SEITE NOCH IN ARBEIT!!
 
 <br>
 
+
+## Projektdetails
+* [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)<details><summary>Description</summary>Checking if the keyword "const" can be used as a synonym for keyword "var" </details>
+
+
 ## Semester 1
 ### Fach 1
 * [1.1.Javascript-keyword-const-](https://github.com/Incrementis/Javascript-keyword-const-)<details><summary>Description</summary>Checking if the keyword "const" can be used as a synonym for keyword "var" </details>
