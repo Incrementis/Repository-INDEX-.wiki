@@ -24,7 +24,7 @@ _**Grundlegende Voraussetzungen:**_
 * [Algorithmen und Strategien zur Entscheidungsunterstützung](https://github.com/Incrementis/Javascript-keyword-const-)<details><summary>Description</summary>Checking if the keyword "const" can be used as a synonym for keyword "var" </details>
 * [Projekt Tabellenbasierte Programmiersprache](https://github.com/Incrementis/Javascript-strict-mode-)<details><summary>Description</summary>Testing strict mode in Javascript <br> <img src="https://github.com/Incrementis/Javascript-strict-mode-/blob/master/Error.JPG"> </details>
 * [Kryptographie](https://github.com/Incrementis/Javascript-concatenating-strict-files-)<details><summary>Description</summary> Checking how strict mode works when concatenating two js files </details>
-* [Deep Learning (WiSe 2020/21)](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)<details><summary>Description</summary>Wrapping the body of two js files to achieve safe strict mode use</details>
+* [Deep Learning](https://github.com/Incrementis/Javascript-wrapping-strict-mode-)<details><summary>Description</summary>Wrapping the body of two js files to achieve safe strict mode use</details>
 
 ### Fach 2
 * [Effiziente Algorithmen -- Teil 2 ](https://github.com/Incrementis/Javascript-floating-point-overview-)<details><summary>Description</summary>Calculates bits to integer, integer to bits and some interesting floating point examples. Check the wiki for detailed information!  <br><hr> <img src="https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg"> <hr> </details>
