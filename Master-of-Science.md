@@ -1,8 +1,6 @@
-![ERROR: No image found!](https://github.com/Incrementis/Repository-INDEX-/blob/master/Effective%20Javascript/Book_Cover.jpg)
+![ERROR: No image found!](https://github.com/Incrementis/Repository-INDEX-/blob/master/Effective%20Javascript/Boo_Cover.jpg)
 
-The idea of the following collection of repositories is to convert the knowledge into own created mini projects, made with the help of the book "_**Effective JavaScript 68 Specific Ways to Harness the Power of JavaScript by David Herman**_".
-Also they should help to confirm the content of the book and can be used as a prop. Another benefit is that by reading the book, the mini projects get a much stronger validation. 
-
+The idea of the following collection of repositories is to
 Please, feel free to use them^^! 
 
 [:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-2)
