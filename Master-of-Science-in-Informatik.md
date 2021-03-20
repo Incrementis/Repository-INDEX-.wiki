@@ -5,10 +5,13 @@ Diese Wiki dient meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Rep
 [:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science#Semester-1)
 
  _**Folgende Tools sind verwendet worden:**_
-
+* [LibreOffice](https://de.libreoffice.org)
+* [Notepad++](https://notepad-plus-plus.org/downloads/)
 
 _**Grundlegende Voraussetzungen:**_
-
+* Algebra für das Fach **Mathematik**
+* Softwareengineering für das Fach **Softwarearchitektur**
+* Datenstruktur und Algorithemn für das Fach **Effiziente Algorithmen**
 
 🏗️ SEITE NOCH IN ARBEIT!! 🏗️ 
 
