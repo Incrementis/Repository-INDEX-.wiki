@@ -11,7 +11,7 @@ Diese Wiki dient meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Rep
 _**Grundlegende Voraussetzungen:**_
 * Algebra für das Fach **Mathematik**
 * Softwareengineering für das Fach **Softwarearchitektur**
-* Datenstruktur und Algorithemn für das Fach **Effiziente Algorithmen**
+* Datenstruktur und Algorithmen für das Fach **Effiziente Algorithmen**
 
 🏗️ SEITE NOCH IN ARBEIT!! 🏗️ 
 
