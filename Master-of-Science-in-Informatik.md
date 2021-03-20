@@ -19,7 +19,7 @@ _**Grundlegende Voraussetzungen:**_
 
 
 ## Projektdetails
-* [Master-of-Science-Informatik-Gesamtprojekt-](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects)<details>Zur Gesamtübersicht aller Master-of-Science-in-Informatik-Projekte</details>
+* [Master-of-Science-Informatik-Gesamtprojekt-](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects)<details><summary>Beschreibung</summary>Zur Gesamtübersicht aller Master-of-Science-in-Informatik-Projekte</details>
 
 
 ## Semester 1
