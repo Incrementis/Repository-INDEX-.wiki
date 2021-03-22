@@ -7,6 +7,7 @@ Diese Wiki dient meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Rep
  _**Folgende Tools sind verwendet worden:**_
 * [LibreOffice](https://de.libreoffice.org)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
+* [Anki](https://apps.ankiweb.net)
 
 _**Grundlegende Voraussetzungen:**_
 * Algebra für das Fach **Mathematik**
