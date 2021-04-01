@@ -31,4 +31,4 @@ _**Grundlegende Voraussetzungen:**_
 * [Softwarearchitektur](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/4)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Softwarearchitektur</details>
 
 
-[:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science#Semester-1)
+[:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
