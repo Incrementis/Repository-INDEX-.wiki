@@ -8,6 +8,7 @@ Diese Wiki dient meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Rep
 * [LibreOffice](https://de.libreoffice.org)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
 * [Anki](https://apps.ankiweb.net)
+* [Graphviz - Graph Visualization Software](http://www.graphviz.org/download/)
 
 _**Grundlegende Voraussetzungen:**_
 * Algebra für das Fach **Mathematik**
