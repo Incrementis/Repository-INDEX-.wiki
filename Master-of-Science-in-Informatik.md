@@ -1,6 +1,6 @@
 ![ERROR: No image found!](https://github.com/Incrementis/Repository-INDEX-/blob/main/Master%20of%20Science/creativeLibrary.png)
 
-Diese Wiki dient meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Repositories ist öfffentlich nicht möglich.
+Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Repositories ist nicht öfffentlich.
 
 [:arrow_down:GANZ RUNTER](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#f%C3%A4cher)
 
