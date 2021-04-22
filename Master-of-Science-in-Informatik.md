@@ -11,7 +11,7 @@ Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkte
 * [Graphviz - Graph Visualization Software](http://www.graphviz.org/download/)
 
 _**Grundlegende Voraussetzungen:**_
-* Algebra, Analysis für das Fach **Mathematik**
+* Algebra, Analysis, Numerik für das Fach **Mathematik**
 * Softwareengineering für das Fach **Softwarearchitektur**
 * Datenstruktur und Algorithmen für das Fach **Effiziente Algorithmen**
 
