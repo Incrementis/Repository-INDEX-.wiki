@@ -25,10 +25,12 @@ _**Grundlegende Voraussetzungen:**_
 
 
 ## Semester 1
-### Fächer
+### Pflichtfächer
 * [Mathematik](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/12)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Mathematik</details>
 * [Effiziente Algorithmen](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/9)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Effiziente Algorithmen</details>
 * [Softwarearchitektur](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/4)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Softwarearchitektur</details>
 
+## Semester 2
+### Wahlpflichtfächer
 
 [:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
