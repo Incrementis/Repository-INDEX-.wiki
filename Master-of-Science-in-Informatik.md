@@ -2,7 +2,7 @@
 
 Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Repositories ist nicht öfffentlich.
 
-[:arrow_down:GANZ RUNTER](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#f%C3%A4cher)
+[:arrow_down:GANZ RUNTER](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#semester%202)
 
  _**Folgende Tools sind verwendet worden:**_
 * [LibreOffice](https://de.libreoffice.org)
