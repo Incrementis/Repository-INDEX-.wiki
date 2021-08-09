@@ -11,6 +11,7 @@ Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkte
 * [Graphviz - Graph Visualization Software](http://www.graphviz.org/download/)
 * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/community/)
 * [draw.io](https://app.diagrams.net/)
+* [Google Chrome](https://www.google.com/chrome/index.html)
 
 _**Grundlegende Voraussetzungen:**_
 * Algebra, Analysis, Numerik für das Fach **Mathematik**
