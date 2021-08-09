@@ -9,6 +9,8 @@ Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkte
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
 * [Anki](https://apps.ankiweb.net)
 * [Graphviz - Graph Visualization Software](http://www.graphviz.org/download/)
+* [Visual Studio 2019](https://visualstudio.microsoft.com/vs/community/)
+* [draw.io](https://app.diagrams.net/)
 
 _**Grundlegende Voraussetzungen:**_
 * Algebra, Analysis, Numerik für das Fach **Mathematik**
