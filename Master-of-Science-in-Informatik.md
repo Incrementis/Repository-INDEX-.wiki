@@ -32,7 +32,7 @@ _**Grundlegende Voraussetzungen:**_
 
 ## Semester 2
 ### Wahlpflichtfächer
-* [Big Data](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/12)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Big Data<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/12)</details>
+* [Big Data](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/12)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Big Data<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/-Wahlpflichtmodul-Big-Data-)</details>
 * [Deep Learning](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/9)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Deep Learning<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Deep-Learning-)</details>
 * [Computervision](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/4)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Computervision<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/12)</details>
 
