@@ -7,8 +7,8 @@ STILL IN WORK!!
 
 | Source        | Brief Description   | Project(s) |
 | ------------- |:-------------:|:-------------:|
-|[Grunt JS: Quick Introduction](https://www.youtube.com/watch?v=sS4sTrd57t8) by Tech CBT| Task manager|[1.3](https://github.com/Incrementis/Javascript-concatenating-strict-files-/wiki),[1.4](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)|
-|[Gulp JS: Quick Introduction (in 30 min)](https://www.youtube.com/watch?v=mbRlB42vQP8) by Tech CBT|Task manager|[1.3](https://github.com/Incrementis/Javascript-concatenating-strict-files-/wiki),[1.4](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)|
+|[Grunt JS: Quick Introduction](https://www.youtube.com/watch?v=sS4sTrd57t8) by Tech CBT| Youtube|[1.3](https://github.com/Incrementis/Javascript-concatenating-strict-files-/wiki),[1.4](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)|
+|[Gulp JS: Quick Introduction (in 30 min)](https://www.youtube.com/watch?v=mbRlB42vQP8) by Tech CBT|Youtube|[1.3](https://github.com/Incrementis/Javascript-concatenating-strict-files-/wiki),[1.4](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)|
 |[How to Install Gulp.js on Windows](http://omcfarlane.co.uk/install-gulp-js-windows/) by Ollie Mc Farlane|Manual|[1.3](https://github.com/Incrementis/Javascript-concatenating-strict-files-/wiki)|
 |[gulp-concat](https://www.npmjs.com/package/gulp-concat) by Eric Schoffstall|Manual|[1.3](https://github.com/Incrementis/Javascript-concatenating-strict-files-/wiki),[1.4](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)|
 |[What is the purpose of wrapping whole Javascript files in anonymous functions like “(function(){ … })()”?](http://stackoverflow.com/questions/2421911/what-is-the-purpose-of-wrapping-whole-javascript-files-in-anonymous-functions-li) asked by Andrew Kou and answered by Vivin Paliath|Stackoverflow|[1.4](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)|
