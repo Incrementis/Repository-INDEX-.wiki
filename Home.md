@@ -8,7 +8,7 @@ Please, feel free to use it as you see fit and enjoy your stay^^!
 
 
 ## My Stats
-Within this topic, you can find some **statistics** about my profile.
+In this topic you will find some **statistics** about my profile.
 
 <img
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=Incrementis"
