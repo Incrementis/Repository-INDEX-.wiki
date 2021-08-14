@@ -11,5 +11,5 @@ Please, feel free to use it as you see fit and enjoy your stay^^!
 In this topic you will find some **statistics** about my profile.
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Incrementis"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Incrementis&show_icons=true&theme=radical"
 />
