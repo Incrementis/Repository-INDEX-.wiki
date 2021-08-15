@@ -13,5 +13,3 @@ In this topic you will find some **statistics** about my profile.
 <img
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=Incrementis&show_icons=true&theme=radical"
 />
-
-![](https://komarev.com/ghpvc/?username=Incrmentis&style=flat-square)
