@@ -5,7 +5,7 @@ In here, there will be or are stored a collection of repositories which temporar
 
 
 * [Ask-me-anything-](https://github.com/Incrementis/Ask-me-anything-)<details><summary>Description</summary>
-Have questions to ask me directly? Try out my AMA!</details>
+~~Have questions to ask me directly? Try out my AMA!~~ Due to new discussion features of GitHub, this repository is not needed.</details>
 * [CNN-steps-simplified-](https://github.com/Incrementis/CNN-steps-simplified-)<details><summary>Description</summary>
 Feedforward visualisation of CNN Layers - <strong>ON PAUSE undefinitely, due to real life challenges! Highly possible that it won`t be done!</strong> </details>
 * [dear-github-2.0](https://github.com/Incrementis/dear-github-2.0)<details><summary>Description</summary>
