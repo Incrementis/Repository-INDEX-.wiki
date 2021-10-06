@@ -12,7 +12,7 @@ Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkte
 * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/community/)
 * [draw.io](https://app.diagrams.net/)
 * [Google Chrome](https://www.google.com/chrome/index.html)
-* [OpneCV](https://opencv.org)
+* [OpenCV](https://opencv.org)
 * [Qt Creator](https://www.qt.io/product/development-tools)
 * [Spyder(Anaconda3)](https://docs.anaconda.com/anaconda/user-guide/tasks/integration/spyder/)
 * [Jupyter Notebook](https://docs.anaconda.com/ae-notebooks/4.3.1/user-guide/basic-tasks/app)
