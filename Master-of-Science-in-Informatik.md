@@ -22,6 +22,7 @@ _**Grundlegende Voraussetzungen:**_
 * Softwareengineering für das Fach **Softwarearchitektur**
 * Datenstruktur und Algorithmen für das Fach **Effiziente Algorithmen**
 * Objektorientierte Programmierkenntnisse(OOP) in C++ für das Fach **Computer Vision**
+* SQL Queries aus Datenbanken für das Fach **Big Data**
 
 🏗️ SEITE NOCH IN ARBEIT!! 🏗️ 
 
