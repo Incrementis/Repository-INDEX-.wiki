@@ -12,5 +12,5 @@ Feedforward visualisation of CNN Layers - <strong>ON PAUSE undefinitely, due to 
 📨 An open letter to GitHub from the maintainers of open source projects</details>
 * [MDN-canvas-tutorial-](https://github.com/Incrementis/MDN-canvas-tutorial-)<details><summary>Description</summary>
 This repository contains undergone MDN canvas tutorial. <strong>It has private/personal use only.</strong></details>
-* [LearnGitRepo](https://github.com/Incrementis/LearnGitRepo)<details><summary>Description</summary>For personal testing and learning git</details> 
+* [LearnGitRepo](https://github.com/Incrementis/LearnGitRepo)<details><summary>Description</summary>For personal testing and learning git and github</details> 
 
