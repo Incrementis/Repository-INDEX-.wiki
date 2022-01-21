@@ -3,6 +3,9 @@
 The idea of the following collection of repositories is to convert the knowledge into own created mini projects, made with the help of the book "_**Effective JavaScript 68 Specific Ways to Harness the Power of JavaScript by David Herman**_".
 Also they should help to confirm the content of the book and can be used as a prop. Another benefit is that by reading the book, the mini projects get a much stronger validation. 
 
+- [x] NOTE:
+>I bought the book _**Effective JavaScript 68 Specific Ways to Harness the Power of JavaScript by David Herman**_ in 2017. This means that some concepts and best practices used in the mini-projects may be out of date. Since the book I'm using is older, I won't adapt new concepts and best practices in the mini-projects. This also applies to upcoming mini-projects.
+
 Please, feel free to use them^^! 
 
 [:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories#item-37)
