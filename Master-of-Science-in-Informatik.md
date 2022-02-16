@@ -47,9 +47,9 @@ _**Grundlegende Voraussetzungen:**_
 
 ## Semester 3
 ### Wahlpflichtfächer
-* [Multimodale Sensorsysteme](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/18)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Big Data<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/-Wahlpflichtmodul-Big-Data-)</details>
-* [Mustererkennung und maschinelles Lernen](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/19)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Deep Learning<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Deep-Learning-)</details>
+* [Multimodale Sensorsysteme](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/18)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Big Data<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Multimodale-Sensorsysteme-)</details>
+* [Mustererkennung und maschinelles Lernen](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/19)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Deep Learning<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Mustererkennung-und-maschinelles-Lernen-)</details>
 ### Hauptseminar
-* [Maschinenethik](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/20)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Computervision<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/-Wahlpflichtmodul-Computervision-)</details>
+* [Maschinenethik](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/20)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Computervision<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Maschinenethik-)</details>
 
 [:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
