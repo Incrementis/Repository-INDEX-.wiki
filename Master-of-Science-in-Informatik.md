@@ -48,7 +48,7 @@ _**Grundlegende Voraussetzungen:**_
 ## Semester 3
 ### Wahlpflichtfächer
 * [Multimodale Sensorsysteme](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/15)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Big Data<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/-Wahlpflichtmodul-Big-Data-)</details>
-* [Mustererkennung](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/16)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Deep Learning<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Deep-Learning-)</details>
+* [Mustererkennung und maschinelles Lernen](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/16)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Deep Learning<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Deep-Learning-)</details>
 ### Hauptseminar
 * [Maschinenethik](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/17)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Computervision<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/-Wahlpflichtmodul-Computervision-)</details>
 
