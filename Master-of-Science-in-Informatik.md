@@ -56,10 +56,10 @@ _**Grundlegende Voraussetzungen:**_
 
 ## Semester 4
 ### Wahlpflichtfächer
-* [Data Science](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/18)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Multimodale Sensorsysteme<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Data-Science-)</details>
-* [Deep Learning für Computer Vision](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/19)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Mustererkennung und maschinelles Lernen<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Deep-Learning-fuer-Computer-Vision-)</details>
+* [Data Science](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/21)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Multimodale Sensorsysteme<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Data-Science-)</details>
+* [Deep Learning für Computer Vision](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/22)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Mustererkennung und maschinelles Lernen<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Deep-Learning-fuer-Computer-Vision-)</details>
 ### Hauptseminar
-* [Funktionale Sicherheit mit embedded Cybersecurity und Gebrauchssicherheit](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/20)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Maschinenethik<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Funktionale-Sicherheit-mit-embedded-Cybersecurity-und-Gebrauchssicherheit-)</details>
+* [Funktionale Sicherheit mit embedded Cybersecurity und Gebrauchssicherheit](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/23)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Maschinenethik<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Funktionale-Sicherheit-mit-embedded-Cybersecurity-und-Gebrauchssicherheit-)</details>
 
 
 [:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
