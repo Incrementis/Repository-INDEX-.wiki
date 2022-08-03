@@ -2,7 +2,7 @@
 
 Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkten Repositories ist nicht öfffentlich.
 
-[:arrow_down:GANZ RUNTER](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#semester-2)
+[:arrow_down:GANZ RUNTER](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#semester-4)
 
  _**Folgende Tools sind verwendet worden:**_
 * [LibreOffice](https://de.libreoffice.org)
@@ -53,5 +53,13 @@ _**Grundlegende Voraussetzungen:**_
 * [Mustererkennung und maschinelles Lernen](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/19)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Mustererkennung und maschinelles Lernen<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Mustererkennung-und-maschinelles-Lernen-)</details>
 ### Hauptseminar
 * [Maschinenethik](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/20)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Maschinenethik<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Maschinenethik-)</details>
+
+## Semester 4
+### Wahlpflichtfächer
+* [Data Science](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/18)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Multimodale Sensorsysteme<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Multimodale-Sensorsysteme-)</details>
+* [Deep Learning für Computer Vision](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/19)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Mustererkennung und maschinelles Lernen<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Mustererkennung-und-maschinelles-Lernen-)</details>
+### Hauptseminar
+* [Funktionale Sicherheit mit embedded Cybersecurity und Gebrauchssicherheit](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/20)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Maschinenethik<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Maschinenethik-)</details>
+
 
 [:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
