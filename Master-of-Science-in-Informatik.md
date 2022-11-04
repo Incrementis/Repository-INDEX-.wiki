@@ -52,7 +52,7 @@ _**Grundlegende Voraussetzungen:**_
 * [Multimodale Sensorsysteme](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/18)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Multimodale Sensorsysteme<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Multimodale-Sensorsysteme-)</details>
 * [Mustererkennung und maschinelles Lernen](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/19)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Mustererkennung und maschinelles Lernen<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Wahlpflichtmodul-Mustererkennung-und-maschinelles-Lernen-)</details>
 ### Hauptseminar
-* [Maschinenethik](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/20)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Maschinenethik<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Maschinenethik-)</details>
+* [Maschinenethik](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/20)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Maschinenethik<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Maschinenethik-)<br>[*Youtube:Pflegeroboter aus Sicht der Maschinenethik*](https://www.youtube.com/watch?v=BpYGXijtpW8&ab_channel=Incrementis)</details>
 
 ## Semester 4
 ### Wahlpflichtfächer
