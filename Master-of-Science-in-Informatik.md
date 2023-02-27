@@ -61,5 +61,8 @@ _**Grundlegende Voraussetzungen:**_
 ### Hauptseminar
 * [Funktionale Sicherheit mit embedded Cybersecurity und Gebrauchssicherheit](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/23)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt Maschinenethik<br>[*Dieser Link führt zum Repository*](https://github.com/Incrementis/Hauptseminar-Funktionale-Sicherheit-mit-embedded-Cybersecurity-und-Gebrauchssicherheit-)</details>
 
+## Semester 5
+### Projekt
+* [Praxisbezogenes Projekt in einem Team](https:)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt<br>[*Dieser Link führt zum Praxisbezogenes Projekt in einem Team Repository*](https:)</details>
 
 [:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
