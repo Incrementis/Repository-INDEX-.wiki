@@ -5,7 +5,7 @@ Work in progress!
 
 
 
-## Baldur's Gate
+## Baldur's Gate EE
 
 ### Mods
 
