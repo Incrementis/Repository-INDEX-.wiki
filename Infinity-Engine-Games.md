@@ -1,8 +1,8 @@
 Work in progress!
 
-* [IEMWC](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-)<details><summary>Description</summary>For example, contains images related to mods in Infinity Engine used on the Github wiki</details>
 [:arrow_down:LAST PAGE](#)
 
+* [IEMWC](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-)<details><summary>Description</summary>For example, contains images related to mods in Infinity Engine used on the Github wiki</details>
 
 
 ## Baldur's Gate EE
