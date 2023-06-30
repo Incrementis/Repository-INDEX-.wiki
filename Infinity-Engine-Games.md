@@ -18,4 +18,6 @@ Work in progress!
 
 #### NPCs
 
+#### Voices
+
 [:arrow_up:FIRST PAGE](#)
