@@ -65,4 +65,9 @@ _**Grundlegende Voraussetzungen:**_
 ### Projekt
 * [Praxisbezogenes Projekt in einem Team](https://github.com/Incrementis/Master-of-Science-Informatik-Gesamtprojekt-/projects/24)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt<br>[*Dieser Link führt zum Praxisbezogenes Projekt in einem Team Repository*](https://github.com/Incrementis/Projekt-Praxisbezogenes-Projekt-in-einem-Team-)</details>
 
+## Semester 6
+### Masterarbeit
+* [TODO](#TODO)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt<br>[*Dieser Link führt zum Praxisbezogenes Projekt in einem Team Repository*](#TODO)</details>
+
+
 [:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
