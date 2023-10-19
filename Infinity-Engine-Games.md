@@ -25,9 +25,9 @@ Work in progress!
 ### Templates
 
 #### Voices
-* [EE PCVI Pack](#)<details><summary>Description</summary>TODO</details>
+* [IEEE PCVI Pack](#)<details><summary>Description</summary>TODO</details>
 * [ieeeaudacitysavefilesforplayercharacter](#)<details><summary>Description</summary>TODO</details>
-* [EE PCVI](#)<details><summary>Description</summary>TODO</details>
+* [IEEE PCVI](#)<details><summary>Description</summary>TODO</details>
 
 
 [:arrow_up:FIRST PAGE](#)
