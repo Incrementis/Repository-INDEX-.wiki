@@ -25,7 +25,7 @@ Work in progress!
 ### Templates
 
 #### Voices
-
+* [EE PCVI Pack](#)<details><summary>Description</summary>TODO</details>
 * [ieeeaudacitysavefilesforplayercharacter](#)<details><summary>Description</summary>TODO</details>
 * [EE PCVI](#)<details><summary>Description</summary>TODO</details>
 
