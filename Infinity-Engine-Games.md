@@ -21,9 +21,9 @@ Work in progress!
 
 * [IEMWC](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-)<details><summary>Description</summary>For example, contains images, vdieos, gifs and WeiDU libraries related to mods in Infinity Engine used on my Github wikis</details>
 
-### Templates
+## Templates
 
-#### Voices
+### Voices
 * [IEEE PCVI Pack](#)<details><summary>Description</summary>TODO</details>
 * [IEEE ASfPC](#)<details><summary>Description</summary>TODO</details>
 * [IEEE PCVI](#)<details><summary>Description</summary>TODO</details>
