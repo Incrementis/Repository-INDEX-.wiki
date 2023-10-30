@@ -67,7 +67,7 @@ _**Grundlegende Voraussetzungen:**_
 
 ## Semester 6
 ### Masterarbeit
-* [TODO](#TODO)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt<br>[*Dieser Link führt zum Praxisbezogenes Projekt in einem Team Repository*](#TODO)</details>
+* [Kein Repository](#)<details><summary>Beschreibung</summary>Zum Kanban Board für das Projekt<br>[*Es gibt kein Link zum Projekt*](#)</details>
 
 
 [:arrow_up:GANZ NACH OBEN](https://github.com/Incrementis/Repository-INDEX-/wiki/Master-of-Science-in-Informatik#projektdetails)
