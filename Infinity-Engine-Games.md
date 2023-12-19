@@ -25,7 +25,7 @@ Work in progress!
 
 ### Voices
 * [IEEE PCVI Pack](#)<details><summary>Description</summary>TODO</details>
-* [IEEE ASfPC](#)<details><summary>Description</summary>TODO</details>
+* [IEEE ASfPC](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/tree/main)<details><summary>Description</summary>This contains Infinity Engine Enhanced Edition game Audacity save files for the player character. PST:EE is not included.<br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks01.png"><br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RawExport01.png"></details>
 * [IEEE PCVI](#)<details><summary>Description</summary>TODO</details>
 
 
