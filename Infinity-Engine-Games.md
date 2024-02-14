@@ -26,7 +26,7 @@ Work in progress!
 ### Voices
 * [IEEE PCVI Pack](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-Pack-)<details><summary>Description</summary>TODO</details>
 * [IEEE ASfPC](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/tree/main)<details><summary>Description</summary>This contains Infinity Engine Enhanced Edition game Audacity save files for the player character. PST:EE is not included.<br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks01.png"><br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RawExport01.png"></details>
-* [IEEE PCVI](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-)<details><summary>Description</summary>TODO</details>
+* [IEEE PCVI](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-)<details><summary>Description</summary>This is a tool that allows you to install player character voice sounds for certain Infinity Engine games.<br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure11.png"></details>
 
 
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Infinity-Engine-Games#baldurs-gate-ee)
