@@ -14,10 +14,11 @@ Diese Wiki dient für meinen privaten Gebrauch, d.h. der Zugang zu den verlinkte
 * [Google Chrome](https://www.google.com/chrome/index.html)
 * [OpenCV](https://opencv.org)
 * [Qt Creator](https://www.qt.io/product/development-tools)
-* [Spyder(Anaconda3)](https://docs.anaconda.com/anaconda/user-guide/tasks/integration/spyder/)
-* [Jupyter Notebook](https://docs.anaconda.com/ae-notebooks/4.3.1/user-guide/basic-tasks/app)
+* [Spyder(Anaconda3)](https://docs.anaconda.com/free/working-with-conda/ide-tutorials/spyder/?highlight=spyder)
+* [Jupyter Notebook](https://docs.anaconda.com/ae-notebooks/)
+* [Jupyter Lab](https://docs.anaconda.com/ae-notebooks/)
 * [X2Go Client](https://wiki.x2go.org/doku.php/download:start)
-* [Google Colab](colab.research.google.com)
+* [Google Colab](https://colab.research.google.com)
 
 _**Grundlegende Voraussetzungen:**_
 * Algebra, Analysis, Numerik für das Fach **Mathematik**
