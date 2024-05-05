@@ -17,6 +17,34 @@ Work in progress!
 
 #### Voices
 
+## Baldur's Gate 2 EE
+
+### Mods
+
+#### Items
+
+#### Areas
+
+#### Quests
+
+#### NPCs
+
+#### Voices
+
+## Icewind Dale EE
+
+### Mods
+
+#### Items
+
+#### Areas
+
+#### Quests
+
+#### NPCs
+
+#### Voices
+
 ## Misc
 
 * [IEMWC](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-)<details><summary>Description</summary>For example, contains images, videos, gifs and WeiDU libraries related to mods in Infinity Engine used on my Github wikis</details>
