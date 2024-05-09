@@ -16,7 +16,7 @@ Work in progress!
 #### NPCs
 
 #### Voices
-* [Dwarven voice: Classic](#TODO)<details><summary>Description</summary>TODO<br><hr> <img alt="TODO" src="TODO"><br><hr> </details>
+* [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice for a custom character that is generated during character creation. The voice is that of a classic dwarf.<br><hr> <img alt="TODO" src="TODO"><br><hr> </details>
 
 ## Baldur's Gate 2 EE
 
