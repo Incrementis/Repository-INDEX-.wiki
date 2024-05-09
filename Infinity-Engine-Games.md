@@ -16,6 +16,7 @@ Work in progress!
 #### NPCs
 
 #### Voices
+* [Dwarven voice: Classic](#TODO)<details><summary>Description</summary>TODO<br><hr> <img alt="TODO" src="TODO"><br><hr> </details>
 
 ## Baldur's Gate 2 EE
 
