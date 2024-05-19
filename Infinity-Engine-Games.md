@@ -7,7 +7,7 @@ Work in progress!
 ### Mods
 
 #### Items
-* [Akun's Gear](https://github.com/Incrementis/Akuns-Gear-)<details><summary>Description</summary>This is an item set mod that contains 2 enchanted katanas and 1 armor for a Wizard Slayer (Fan-Fiction)<br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Weave_to_Dust.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B1.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B2.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B3.png"> <hr> <br> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/WizardSlayerMale.png"> <hr> <br> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/WizardSlayerFemale.png"> <hr></details>
+* [Akun's Gear](https://github.com/Incrementis/Akuns-Gear-)<details><summary>Description</summary>This is an item set mod that contains 2 enchanted katanas and 1 armor for a Wizard Slayer (Fan-Fiction).<br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Layers_of_Compassion.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Weave_to_Dust.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B1.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B2.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/Icons/II_Power_Crave%2B3.png"> <hr> <br> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Male/WizardSlayerMale.png"> <hr> <br> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/AkunsGear/PaperdollImages/Female/WizardSlayerFemale.png"> <hr></details>
 
 #### Areas
 
@@ -16,7 +16,7 @@ Work in progress!
 #### NPCs
 
 #### Voices
-* [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice for a custom character that is generated during character creation. The voice is that of a classic dwarf.<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/CaveAndDwarf.png"><br><hr> </details>
+* [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice for a custom character that is generated during character creation. The voice is that of a classic dwarf (Fan-Fiction).<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/CaveAndDwarf.png"><br><hr> </details>
 
 ## Baldur's Gate 2 EE
 
@@ -31,7 +31,7 @@ Work in progress!
 #### NPCs
 
 #### Voices
-* [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice for a custom character that is generated during character creation. The voice is that of a classic dwarf.<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/CaveAndDwarf.png"><br><hr> </details>
+* [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice for a custom character that is generated during character creation. The voice is that of a classic dwarf (Fan-Fiction).<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/CaveAndDwarf.png"><br><hr> </details>
 
 ## Icewind Dale EE
 
@@ -46,7 +46,7 @@ Work in progress!
 #### NPCs
 
 #### Voices
-* [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice for a custom character that is generated during character creation. The voice is that of a classic dwarf.<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/CaveAndDwarf.png"><br><hr> </details>
+* [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice for a custom character that is generated during character creation. The voice is that of a classic dwarf (Fan-Fiction).<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/CaveAndDwarf.png"><br><hr> </details>
 
 ## Misc
 
