@@ -2,7 +2,7 @@ Work in progress!
 
 [:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Infinity-Engine-Games#voices-1)
 
-## Baldur's Gate EE
+## Baldur's Gate EE (and Siege of Dragonspear)
 
 ### Mods
 
