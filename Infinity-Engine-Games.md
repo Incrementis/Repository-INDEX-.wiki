@@ -18,7 +18,7 @@ Work in progress!
 #### Voices
 * [Dwarven voice: Classic](https://github.com/Incrementis/IEEE-Dwarven-Voice-Classic-)<details><summary>Description</summary>This is a custom voice mod for a custom character that is generated during character creation. The voice is that of a classic dwarf (Fan-Fiction).<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/CaveAndDwarf.png"><br><hr> </details>
 
-* [Halforc voice: Classic](https://github.com/Incrementis/IEEE-Halforc-Voice-Classic-)<details><summary>Description</summary>This is a custom voice mod for a custom character that is generated during character creation. The voice is that of a classic Halforc(Fan-Fiction).<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/WildsAndHalforc.png"><br><hr> </details>
+* [(NOT YET READY)Halforc voice: Classic](https://github.com/Incrementis/IEEE-Halforc-Voice-Classic-)<details><summary>Description</summary>This is a custom voice mod for a custom character that is generated during character creation. The voice is that of a classic Halforc(Fan-Fiction).<br><hr> <img alt="Image not found!" width="500" height="400" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Dwarven%20Voice%20Classic/Images/WildsAndHalforc.png"><br><hr> </details>
 
 ## Baldur's Gate 2 EE
 
