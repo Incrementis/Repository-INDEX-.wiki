@@ -63,4 +63,4 @@ Work in progress!
 * [IEEE PCVI](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-)<details><summary>Description</summary>This is a tool and a template that allows you to install player character voice sounds for certain Infinity Engine games.<br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure11.png"></details>
 
 
-[:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Infinity-Engine-Games#baldurs-gate-ee)
+[:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Infinity-Engine-Games#baldurs-gate-ee-and-siege-of-dragonspear)
