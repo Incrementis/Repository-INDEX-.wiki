@@ -28,6 +28,8 @@ Work in progress!
 
 #### Items
 
+* [Tutoril's Historical Encyclopedias](https://github.com/Incrementis/Tutorils-Historical-Encyclopedias-)<details><summary>Description</summary>Contains encyclopedias of in-game history book series to eliminate searching for the historybook parts. This is a mod for the Infinity Engine games BGEE(SoD),BG2EE and IWDEE. <br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/drow_encyclopedia.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/north_encyclopedia.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/shadowdale_encyclopedia.png"> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Icons/waterdeep_encyclopedia.png"> <hr> <br> <img width="500" height="375" src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/Tutoril's%20Historical%20Encyclopedias/Reading%20Sequence/BG2EE_north.png"> <hr></details>
+
 #### Areas
 
 #### Quests
