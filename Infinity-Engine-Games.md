@@ -1,6 +1,6 @@
 Work in progress!
 
-[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Infinity-Engine-Games#voices-1)
+[:arrow_down:LAST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Infinity-Engine-Games#documentation)
 
 ## Baldur's Gate EE (and Siege of Dragonspear)
 
