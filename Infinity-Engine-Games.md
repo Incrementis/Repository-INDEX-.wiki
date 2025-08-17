@@ -76,4 +76,7 @@ Work in progress!
 ### Animation
 * [IE AutoSpriter](https://github.com/Incrementis/IE-AutoSpriter-)<details><summary>Description</summary>Infinity Engine AutoSpriter is a Blender add-on that automates sprite creation from creature animations for IE games.<br><hr> <img src="https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IE%20AutoSpriter/Images/IE%20Autospriter%20closed.png"><hr></details>
 
+### Documentation
+* [iesdp](https://github.com/Incrementis/iesdp)<details><summary>Description</summary>Forked [repository](https://github.com/Gibberlings3/iesdp) from Gibberlings3<br><hr><img src="https://github.com/Incrementis/iesdp/blob/master/images/iesdp_logo.png"><hr></details>
+
 [:arrow_up:FIRST PAGE](https://github.com/Incrementis/Repository-INDEX-/wiki/Infinity-Engine-Games#baldurs-gate-ee-and-siege-of-dragonspear)
