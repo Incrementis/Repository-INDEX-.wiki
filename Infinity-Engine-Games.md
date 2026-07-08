@@ -65,7 +65,7 @@ Work in progress!
 ## Misc
 
 * [IEMWC-Main](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-)<details><summary>Description</summary>For example, contains images, videos, gifs and WeiDU libraries related to mods in Infinity Engine used on my Github wikis</details>
-* [IEMWC-Sub-Module-000](https://github.com/Incrementis/Z-IEMWC000-SUB_REPO)<details><summary>Description</summary>For example, contains images, videos, gifs and WeiDU libraries related to mods in Infinity Engine used on my Github wikis</details>
+* [IEMWC-Sub-Module-000](https://github.com/Incrementis/Z-IEMWC000-SUB_REPO)<details><summary>Description</summary>Sub repository for "Infinity-Engine-Modding-Wiki-Content-"</details>
 
 ## Templates & Tools
 
